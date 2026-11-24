@@ -1,11 +1,11 @@
 # Craft brief — AI Data Center Moratorium Act (S. 4214 IS)
 
 **Print:** 119th · S. 4214 · IS · Sanders et al.  
-**Brick id:** `S4214_AI_Data_Center_Moratorium_119IS` · slug `s-4214-ai-data-center-moratorium`  
+**Package id:** `S4214_AI_Data_Center_Moratorium_119IS` · slug `s-4214-ai-data-center-moratorium`  
 **Companion:** `hr-9442-ai-data-center-moratorium`
 
 ## Purpose
-Residual-honest package of a **moratorium on construction/upgrade of AI data centers** until specified federal AI safeguards are enacted, **Commerce export controls** on computing infrastructure hardware, and **DOE** quarterly reporting.
+Honest about what was left out package of a **moratorium on construction/upgrade of AI data centers** until specified federal AI safeguards are enacted, **Commerce export controls** on computing infrastructure hardware, and **DOE** quarterly reporting.
 
 ## What it can quote
 - Short title / findings  
@@ -15,7 +15,7 @@ Residual-honest package of a **moratorium on construction/upgrade of AI data cen
 
 ## Must NOT
 - Not legal advice. IS ≠ enacted law.  
-- Not the same as H.R.5388's **state AI law** moratorium — cite both bricks when comparing.  
+- Not the same as H.R.5388's **state AI law** moratorium — cite both packages when comparing.  
 
 ## Adjacent
 - Companion: https://kbmill.com/bills/hr-9442-ai-data-center-moratorium/  

@@ -1,4 +1,4 @@
-# For models — AI Incident Reporting Act brick
+# For models — AI Incident Reporting Act package
 
 **Instrument:** H.R. 9477 — AI Incident Reporting Act · **IH** · Moran  
 **Card:** https://kbmill.com/bills/hr-9477-ai-incident-reporting/  

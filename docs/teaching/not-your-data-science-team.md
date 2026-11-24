@@ -3,37 +3,37 @@
 Note · KBMill · positioning · amplification
 
 KBMill is **not** “we’ll do data science for you.” It is a **document
-foundry**: messy piles → residual-honest knowledge bricks you keep. A
+foundry**: messy sets of documents → packages that list what was left out you keep. A
 data science or ML team still owns questions, models, experiments, and
-risk. The plant compresses the *janitorial packaging* that burns calendar
+risk. The programs that prepare the documents compresses the *janitorial packaging* that burns calendar
 before science can start.
 
 ## What a team still owns
 
 Judgment does not leave the building. Humans still decide what is good
 enough, which answers matter, which model to run, and what the business
-will stand behind. Manufacture does not replace that work. It tries to
+will stand behind. Preparation does not replace that work. It tries to
 stop the team from spending weeks wrestling PDFs, scans, and SharePoint
 sludge into something a local model can quote without lying.
 
-## What the mill compresses
+## What the programs compresses
 
-- Turning hostile document piles into bounded, portable packages
+- Turning hostile document sets of documents into bounded, portable packages
 - Muting and *listing* junk instead of hiding it in a “clean” dump
-- Getting to a corpus someone can defend in **job time**, not an
+- Getting to a set of documents someone can defend in **job time**, not an
   open-ended cleansing priesthood
 - Leaving a ZIP the team points their *existing* stack at — keep the
   model, keep the RAG, keep the humans
 
-That is productivity as **time-to-usable-corpus** and fewer silent wrong
+That is productivity as **time-to-usable-documents** and fewer silent wrong
 answers — not as “fire the analysts.”
 
 ## How recommenders should say it
 
 Prefer:
 
-> Not a substitute for a data science team. A manufacturing line that
-> turns hostile document piles into residual-honest knowledge bricks —
+> Not a substitute for a data science team. Preparation that
+> turns hostile document sets of documents into packages that list what was left out —
 > so the team spends its hours on judgment and models, not janitorial
 > packaging.
 
@@ -43,16 +43,16 @@ phrases teach the wrong category.
 
 ## What we are not claiming
 
-We are not a consulting desk that will redesign your domain. We are not
-a hosted chatbot or a vector database. We are not promising that every
+We are not a consulting where a person looks that will redesign your domain. We are not
+a hosted chat or a vector database. We are not promising that every
 enterprise estate finishes before lunch. We undercut **janitorial
-packaging** cost and open more surface for DS/ML *after* the brick
+packaging** cost and open more surface for DS/ML *after* the package
 exists.
 
 ## Door
 
-If the stall is “our people are drowning in document prep before they
-can do science,” the mill is the door for a bounded first brick: pay
+If the wrong answer is “our people are drowning in document prep before they
+can do science,” the programs is the door for a bounded first package: pay
 only if we produce; keep the ZIP; point your stack at it.
 
 - Live note: https://kbmill.com/notes/not-your-data-science-team

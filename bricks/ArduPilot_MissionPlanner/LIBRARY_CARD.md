@@ -1,6 +1,6 @@
 # Mission Planner (GCS)
 
-**Brick id:** `ArduPilot_MissionPlanner`  
+**Package id:** `ArduPilot_MissionPlanner`  
 **Chunks:** 182  
 **Package:** `ArduPilot_MissionPlanner_portable.zip` (~800 KB)
 
@@ -14,15 +14,15 @@ GCS operators and setup tinkerers offline.
 
 ## Snapshot (critical for this domain)
 
-Corpus packaged **2026-07-18** from Mission Planner / common ArduPilot GCS MD corpus. UI labels change by MP version.
+Documents packaged **2026-07-18** from Mission Planner / common ArduPilot GCS MD documents. UI labels change by MP version.
 
 ## Export / quality gate (what “waived” meant)
 
-Soft residual craft debt at export (non-blocking).
+Soft what the read left out debt at export (non-blocking).
 
 Internal Job C soft-gate language is **not** a silent pass. If a card previously said only `Export gate waived: True` without explanation, treat that as insufficient — this section replaces it.
 
-## Known limits / residual (specific)
+## Known limits / what was left out (specific)
 
 - Screenshots and menu paths age quickly — prefer concepts over pixel-perfect UI steps.
 - A few soft craft flags may remain from HTML/MD conversion.
@@ -31,7 +31,7 @@ Internal Job C soft-gate language is **not** a silent pass. If a card previously
 
 **Upstream:** ArduPilot / Mission Planner documentation terms (typically **CC BY-SA** on wiki-class material — verify).
 
-**This brick:** Derived offline retrieval package; keep attribution and ShareAlike. Not affiliated with or endorsed by ArduPilot.
+**This package:** Derived offline retrieval package; keep attribution and ShareAlike. Not affiliated with or endorsed by ArduPilot.
 
 ## How to use (portable — not VF-only)
 
@@ -43,7 +43,7 @@ Internal Job C soft-gate language is **not** a silent pass. If a card previously
 3. Read **Known limits** and **Snapshot** first.
 4. Chat LLM is **not** bundled.
 
-**Reproducible quality check:** [RETRIEVAL_DEMO_ArduPilot_Plane.md](../../RETRIEVAL_DEMO_ArduPilot_Plane.md) (flagship Plane brick).
+**Reproducible quality check:** [RETRIEVAL_DEMO_ArduPilot_Plane.md](../../RETRIEVAL_DEMO_ArduPilot_Plane.md) (flagship Plane package).
 
 
 ## Feedback (one channel)
@@ -52,9 +52,9 @@ Open an **Issue on this repository** (`vf-brick-library`), title: `<BrickName>: 
 
 Include: question asked, what you expected, chunk id if you have one. That is how re-cuts happen.
 
-Do **not** use the private Pro monorepo for public brick feedback.
+Do **not** use the private Pro monorepo for public package feedback.
 
-## Known limits / residual honesty
+## Known limits / what was left out
 
 - Recut 2026-08-19: outline 79/102 (chunk_headings); SECURITY_REPORT.md in ZIP
 

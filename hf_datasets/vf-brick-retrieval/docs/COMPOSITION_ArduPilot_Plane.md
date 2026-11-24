@@ -1,15 +1,15 @@
-# Composition note — ArduPilot Plane shelf
+# Composition note — ArduPilot Plane library
 
 **Status:** Public composition example (2026-08-12)  
-**Principle:** *Compose, don’t melt.* Separate bricks for separate jobs; route queries by facet.
+**Principle:** *Compose, don’t melt.* Separate packages for separate jobs; route queries by facet.
 
-This is the flagship **multi-brick** story in the library: one vehicle domain, several residual-honest packages, not one mega-index of “all of ArduPilot.”
+This is the flagship **more than one package** story in the library: one vehicle domain, several packages that list what was left out, not one mega-index of “all of ArduPilot.”
 
 ---
 
-## The shelf (core trio)
+## The library (core trio)
 
-| Brick | Chunks (approx.) | Source shape | Job for the LLM |
+| Package | Chunks (approx.) | Source shape | Job for the LLM |
 |-------|-----------------:|--------------|-----------------|
 | [`ArduPilot_Plane`](bricks/ArduPilot_Plane/) | 335 | Ops wiki / HTML | **How** — modes, setup, failsafe, TECS narrative, first flight |
 | [`ArduPilot_Plane_Params`](bricks/ArduPilot_Plane_Params/) | 1781 | Structured parameter list | **What** — each param name, meaning, values |
@@ -17,7 +17,7 @@ This is the flagship **multi-brick** story in the library: one vehicle domain, s
 
 Optional same-family facets (not required for the core story):
 
-| Brick | Job |
+| Package | Job |
 |-------|-----|
 | [`ArduPilot_MissionPlanner`](bricks/ArduPilot_MissionPlanner/) | GCS UI / Mission Planner procedures |
 | [`CubePilot_FC`](bricks/CubePilot_FC/) | Flight-controller hardware manuals |
@@ -25,14 +25,14 @@ Optional same-family facets (not required for the core story):
 
 ---
 
-## Why not one melted brick?
+## Why not one melted package?
 
-| Melted “all ArduPilot” dump | Composed shelf |
+| Melted “all ArduPilot” dump | Composed library |
 |----------------------------|----------------|
 | Ops prose and param tables compete in one ranking | Route ops questions → Plane; param questions → Params |
 | Protocol noise dilutes flight-mode answers | Protocol lives in MAVLink |
-| Residual profile becomes unreadable | Each brick has its own residual card |
-| Hard to mute junk without nuking good pages | Facet-level mute / soft residual |
+| What was left out profile becomes unreadable | Each package has its own what was left out card |
+| Hard to mute junk without nuking good pages | Facet-level mute / soft leftover |
 
 LLM-native packaging means the **model is the primary user** of each package. Composition is how you scale a domain without becoming an unbounded dump.
 
@@ -50,17 +50,17 @@ User question
     └─ ambiguous → search Plane first; if hit is thin, Params; cite brick id
 ```
 
-**Human custody:** routing can be soft (keywords + brick craft notes) or hard (user selects shelf). Do not invent param values not present in the Params brick.
+**Human custody:** routing can be soft (keywords + package craft notes) or hard (user selects library). Do not invent param values not present in the Params package.
 
 ---
 
-## Residual profiles (why developers care)
+## What was left out profiles (why developers care)
 
-| Brick | Residual character |
+| Package | What was left out character |
 |-------|-------------------|
-| **Plane (ops)** | Cleaner technical prose; soft residual possible; public **20-question** retrieval demo |
-| **Plane_Params** | **Large soft residual by design** (table density, repeated structure); still retrieval-useful; public **15-question** demo |
-| **MAVLink** | Protocol facet; soft residual possible; retrieval smoke optional later |
+| **Plane (ops)** | Cleaner technical prose; a soft leftover is possible; public **20-question** retrieval demo |
+| **Plane_Params** | **Large soft leftover by design** (table density, repeated structure); still retrieval-useful; public **15-question** demo |
+| **MAVLink** | Protocol facet; a soft leftover is possible; retrieval smoke optional later |
 
 Dense param tables are a **different stress** from wiki ops or OCR history (Skylab). That is intentional diversity.
 
@@ -84,9 +84,9 @@ Hub: [CMiller/kbmill-brick-retrieval](https://huggingface.co/datasets/CMiller/kb
 1. Unzip each `*_portable.zip` you need (do not require Pro).  
 2. Load only the facets your route selected.  
 3. Respect `muted` / `exclude_from_rag` when present.  
-4. Prefer brick embeddings + same embed family for ranking; re-embed only with a named model if comparing.  
-5. Cite **brick + chunk_id** (and heading when present).  
-6. Read craft / library cards for limits — especially Params soft residual.
+4. Prefer package embeddings + same embed family for ranking; re-embed only with a named model if comparing.  
+5. Cite **package + chunk_id** (and heading when present).  
+6. Read craft / library cards for limits — especially Params soft leftover.
 
 ---
 
@@ -98,4 +98,4 @@ Hub: [CMiller/kbmill-brick-retrieval](https://huggingface.co/datasets/CMiller/kb
 
 ---
 
-*Composition example for KBMill portable bricks — CMiller56 / kbmill.com**
+*Composition example for KBMill portable packages — CMiller56 / kbmill.com**

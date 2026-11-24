@@ -2,11 +2,11 @@
 
 **Print:** 119th Congress · H.R. 10152 · Introduced in House (IH)  
 **Sponsor:** Evans  
-**Source:** GovInfo HTML → `prep.gpo_bill_html` → KBMill Small mill  
-**Brick id:** `HR10152_Open_Source_AI_Leadership_119IH` · slug `hr-10152-open-source-ai-leadership`
+**Source:** GovInfo HTML → `prep.gpo_bill_html` → KBMill Small preparation  
+**Package id:** `HR10152_Open_Source_AI_Leadership_119IH` · slug `hr-10152-open-source-ai-leadership`
 
 ## Purpose
-Residual-honest package of Commerce support for adoption/use of **qualified open models**, foreign-adversary model assessment, and definitions of open / qualified open models (weights publicly released or open license).
+Honest about what was left out package of Commerce support for adoption/use of **qualified open models**, foreign-adversary model assessment, and definitions of open / qualified open models (weights publicly released or open license).
 
 ## What it can quote
 - SEC. 2 Commerce actions to support qualified open models  
@@ -17,7 +17,7 @@ Residual-honest package of Commerce support for adoption/use of **qualified open
 ## Must NOT
 - Not legal advice. IH ≠ enacted law.  
 - Do not invent export-control or FRONTIER IVO duties into this print.  
-- Contrast with FRONTIER / S.2938 only via their bricks.
+- Contrast with FRONTIER / S.2938 only via their packages.
 
 ## Adjacent
 - FRONTIER H.R.9925 — https://kbmill.com/bills/hr-9925-frontier-act/  

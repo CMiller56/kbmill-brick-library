@@ -1,38 +1,38 @@
 # Look, don't trust me — ArduPilot Plane Params retrieval demo
 
-**Brick:** [`ArduPilot_Plane_Params`](bricks/ArduPilot_Plane_Params/)  
+**Package:** [`ArduPilot_Plane_Params`](bricks/ArduPilot_Plane_Params/)  
 **Generated:** 2026-08-12  
-**Method:** cosine top-3 over brick embeddings (nomic-embed-text v1.5); query embed with search_query: prefix via SentenceTransformer
+**Method:** cosine top-3 over package embeddings (nomic-embed-text v1.5); query embed with search_query: prefix via SentenceTransformer
 
-This page is a **published, verifiable demonstration** that the brick retrieves real content — not a marketing claim.
+This page is a **published, verifiable demonstration** that the package retrieves real content — not a marketing claim.
 
 ## What this is (and is not)
 
 | This demo shows | This demo is not |
 |----------------|------------------|
-| **15 real questions** run against the **published brick embeddings** | An LLM “chat” transcript (no model invented these excerpts) |
+| **15 real questions** run against the **published package embeddings** | An LLM “chat” transcript (no model invented these excerpts) |
 | **Top-3 hits** with **cosine score**, **chunk id**, **heading**, and **excerpt** | A guarantee of perfect param selection for flight |
-| Evidence you can **re-run yourself** after unzipping the brick | A substitute for the ArduPilot parameter documentation |
+| Evidence you can **re-run yourself** after unzipping the package | A substitute for the ArduPilot parameter documentation |
 
 Anyone with the portable ZIP + the same embed model can reproduce these rankings.
 
 ## Why params (not ops)
 
-This brick is the **dense parameter table** facet — not flight-mode doctrine. Pair with [`ArduPilot_Plane`](bricks/ArduPilot_Plane/) for ops narrative and [`ArduPilot_MAVLink`](bricks/ArduPilot_MAVLink/) for protocol. See **[COMPOSITION_ArduPilot_Plane.md](COMPOSITION_ArduPilot_Plane.md)**.
+This package is the **dense parameter table** facet — not flight-mode doctrine. Pair with [`ArduPilot_Plane`](bricks/ArduPilot_Plane/) for ops narrative and [`ArduPilot_MAVLink`](bricks/ArduPilot_MAVLink/) for protocol. See **[COMPOSITION_ArduPilot_Plane.md](COMPOSITION_ArduPilot_Plane.md)**.
 
-| Brick | Role |
+| Package | Role |
 |-------|------|
 | [ArduPilot_Plane](bricks/ArduPilot_Plane/) | How to fly / configure (ops wiki) |
 | **[ArduPilot_Plane_Params](bricks/ArduPilot_Plane_Params/)** | What each parameter *is* (structured list → chunks) |
 | [ArduPilot_MAVLink](bricks/ArduPilot_MAVLink/) | Wire protocol messages |
 
-**Residual:** large soft residual by design (param table density). Soft residual craft notes live on the brick card — not hidden. **Not flight-critical advice.**
+**What was left out:** large soft leftover by design (param table density). Soft what the read left out notes live on the package card — not hidden. **Not flight-critical advice.**
 
 ## How to re-run (reproduce)
 
 1. Download [`ArduPilot_Plane_Params_portable.zip`](bricks/ArduPilot_Plane_Params/ArduPilot_Plane_Params_portable.zip) and unzip.
 2. Load `embeddings.npy` + chunk list from `kb.json` / `chunks.jsonl`.
-3. Embed each question with **nomic-embed-text** v1.5 using the brick’s **query** task prefix (`search_query: `).
+3. Embed each question with **nomic-embed-text** v1.5 using the package’s **query** task prefix (`search_query: `).
 4. Cosine-rank against the matrix; compare top hits to the tables below.
 
 Scores below are **cosine similarity** (higher is better). Excerpts are truncated source text from the hit chunk — not model paraphrases.
@@ -225,4 +225,4 @@ Machine twin: [`demos/ardupilot_plane_params_eval.json`](demos/ardupilot_plane_p
 Ops wiki twin: [RETRIEVAL_DEMO_ArduPilot_Plane.md](RETRIEVAL_DEMO_ArduPilot_Plane.md)  
 Composition: [COMPOSITION_ArduPilot_Plane.md](COMPOSITION_ArduPilot_Plane.md)
 
-*Generated against published brick embeddings (nomic-embed-text v1.5). Residual craft notes live on the brick card.*
+*Generated against published package embeddings (nomic-embed-text v1.5). What was left out craft notes live on the package card.*

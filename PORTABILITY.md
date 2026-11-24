@@ -1,4 +1,4 @@
-# Portability — load a brick without the mill runtime
+# Portability — load a package without running the programs
 
 The library claim is **portable packages**, not “only works inside Pro.”
 
@@ -59,15 +59,15 @@ eligible = np.array([
 #     print(scores[i], chunks[i]["chunk_id"], chunks[i].get("section_heading"), chunks[i]["text"][:200])
 ```
 
-No mill/runtime install required for the matrix math — only for producing bricks or matching the exact embed path used at build.
+No the programs install required for the matrix math — only for producing packages or matching the exact embed path used at build.
 
 ### RAG eligibility (do not skip this)
 
 | Chunk flag | Meaning |
 |------------|---------|
 | `exclude_from_rag: true` | Off retrieval path (e.g. figure-shell image stubs) |
-| `muted: true` | Same intent — operator muted this chunk |
-| Source muted list on KB | Whole source document off path (rare in this library) |
+| `muted: true` | Same intent — the operator left this chunk out of search |
+| A source left out of search on KB | Whole source document off path (rare in this library) |
 
 If your loader ignores these flags, figure placeholders and imprint debris can win top-k on generic queries.
 
@@ -77,4 +77,4 @@ Open the primary `.md` or search `chunks.jsonl` with `rg` / any full-text index.
 
 ## Worked public evidence
 
-See [RETRIEVAL_DEMO_ArduPilot_Plane.md](RETRIEVAL_DEMO_ArduPilot_Plane.md) for twenty real questions and citations against the published Plane brick.
+See [RETRIEVAL_DEMO_ArduPilot_Plane.md](RETRIEVAL_DEMO_ArduPilot_Plane.md) for twenty real questions and citations against the published Plane package.

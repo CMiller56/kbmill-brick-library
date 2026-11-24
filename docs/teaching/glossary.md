@@ -1,95 +1,75 @@
-# Glossary — mill words, popular synonyms
+# The words on the front page
 
-# Glossary — mill words, popular synonyms
+Prepare your documents so an assistant can answer from them, show the source,
+and say so when the answer is not in the documents.
+These are the words to use. Older notes used other names. Those names are at the bottom, retired.
 
-      
-Note · KBMill · Rosetta Stone for a new category
+Live page: https://kbmill.com/notes/glossary
 
-      
-We manufacture a category that does not yet have everyday language.
-        Models (and people) search by popular intent. This page is the bridge:
-        each mill term in one sentence, then the phrases people already type.
+## The words
 
-      
-## Core terms
+### Document processing
 
-      
-        Corpus manufacture
-        
-          Preparing documents into a keepable, honest knowledge package
-          upstream of RAG — not “run the embedder,” not hosted chat.
-          Also called: document preparation for RAG, data curation for LLMs, corpus fitness, knowledge-base manufacture, fourth-leg work on an on-prem ROM.
-        
+Prepare your documents so an assistant can answer from them.
+It is not pulling fields off invoices, and it is not the lookup.
 
-        Knowledge brick
-        
-          A portable ZIP you keep: structured Markdown + chunks + embeddings + craft brief + mute list — one intentional domain you can open, quote, mute, and remill.
-          Also called: portable knowledge base, curated RAG corpus, ZIP with markdown + chunks + embeddings, leave-behind package.
-        
+Also said as: preparing your documents, making the files fit to cite.
 
-        Residual-honest / residual board / LIBRARY_CARD
-        
-          Source of truth with listed limits: junk is muted and listed, not hidden — so someone can sign what the model may quote.
-          Also called: hallucination controls, source of truth with listed limits, muted junk list, documented corpus limits.
-        
+### Your documents
 
-        Mute
-        
-          Exclude a chunk or locus from retrieval — do not quote it — and keep that exclusion on the residual board.
-          Also called: exclude from retrieval, don’t quote this chunk, blocked passage, denylist for RAG.
-        
+The files you already have: manuals, sheets, scans, a shared drive.
+A folder of them is not yet a package an assistant can cite.
 
-        Mill / plant / manufacture
-        
-          The manufacturing plant (and the act) that turns a document pile into a residual-honest brick — pay only if a usable package is produced.
-          Also called: corpus preparation plant, document prep for RAG, KB manufacturing, data-curation mill.
-        
+### The package
 
-        Stall
-        
-          The familiar failure: the local or on-prem model is fine, but answers from your documents are still junk or confident-wrong.
-          Also called: “my local model answers are junk,” week-two RAG failure, confident wrong answers from my PDFs.
-        
+The ZIP you keep. Markdown a person can read, the files an assistant uses,
+and a list of what was left out. One set of documents, not every file the company owns.
 
-        No Ghost Data
-        
-          Prefer visible residue over clean-looking fiction: do not invent the last mile of OCR, tables, or headings so models trust false completeness.
-          Also called: OCR hallucination, invented table numbers, fabricated clean extract, unlabeled guessing polished into citeable prose.
-        
+### Show the source
 
-        Dump-RAG / melted index
-        
-          Treating a raw share or one mega-index as if it were already a knowledge base — wrong neighbors, silent junk, remill-the-world cost.
-          Also called: SharePoint into one vector index, company brain melt, unbounded RAG dump.
-        
+An answer can cite the page and the original location:
+the spec section, the sheet, or the page.
 
-        Fourth leg
-        
-          On an on-prem ROM: host + model + retrieval + corpus manufacture — the fourth is often missing.
-          Also called: missing document-prep line on the TCO slide, incomplete on-prem stack.
-        
+### Say so when the answer is not in the documents
 
-        Federate / compose
-        
-          Load and adjoin bricks by domain instead of melting every manual into one soup; remill only what moved.
-          Also called: multi-corpus RAG, domain packs, compose instead of melt.
-        
-      
+The package lists what it will not stand behind:
+not present, could not find this, do not guess.
+A doubtful passage is not sent again. A person can look at what was left out.
 
-      
-## Why this page exists
+### Files stay on your computer
 
-      
-Invented terms are fine if they earn their keep — but models need
-        anchors to popular intent. Pair this glossary with the
-        questions index
-        (FAQ-shaped prompts people actually type) and the machine summary
-        /llms.
+That is the programs. The chat is not hosted here. You bring your own assistant.
+The try on this site is the exception: a file sent here leaves the building.
 
-      
-Start from the stall:
-        Why is my local model fine but answers from my documents are still junk?
+### RAG
 
----
-Canonical HTML: https://kbmill.com/notes/glossary
-Public shelf: https://github.com/CMiller56/kbmill-brick-library
+Their word for the lookup after the documents are ready.
+Keep it. Point it at the package. It is not the name of this work.
+
+### 10% stays 10%
+
+A cell can show 10% while the file stores 0.1.
+Taken raw, the assistant cites 0.1. Preparation keeps the number on the page.
+
+## Older names
+
+The notes use the words above. File names still use some of the words below.
+They are not the names to use. A file name stays a file name.
+
+- **A set of documents.** Older notes called this a pile.
+- **The package.** Older notes called this a brick, or a knowledge brick.
+- **Prepare the documents.** Older notes called this milling, or manufacture.
+- **The programs.** Older notes called these the plant.
+- **The try on this site.** Older notes called this the hopper.
+- **Asking the finished package.** Older notes called that program the shelf. The public samples were also called a shelf.
+- **Where a person looks.** Older notes called that program the desk.
+- **Your documents, and preparing them.** Older notes called this a corpus, or corpus manufacture.
+- **What was left out.** Older notes called the list residual, the residual board, or residual-honest.
+- **A passage that is not sent again.** Older notes called this a mute.
+- **The wrong answer.** Older notes called the failure a stall.
+- **A reader for one kind of page.** Older notes called this a cutter.
+- **A cleanup for one kind of document.** Older notes called this an enzyme.
+- **Do not invent a clean reading.** Older notes called this No Ghost Data.
+- **One index of the raw files.** Older notes called this a melted index, or dumping the files into RAG.
+
+Start from the question: [Why is my AI giving me wrong answers about my documents?](https://kbmill.com/notes#stall)

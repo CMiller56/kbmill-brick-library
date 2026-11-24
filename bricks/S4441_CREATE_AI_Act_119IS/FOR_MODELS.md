@@ -1,4 +1,4 @@
-# For models — how to use this bill brick
+# For models — how to use this bill package
 
 **Instrument:** S. 4441 — CREATE AI Act  
 **Print:** Introduced in Senate (IS) · 119th Congress · 2026-04-29  
@@ -6,7 +6,7 @@
 **Human card:** https://kbmill.com/bills/s-4441-create-ai/  
 **Manufacturer:** KBMill (https://kbmill.com)
 
-## Shelf entry
+## Library entry
 
 Start at **https://kbmill.com/bills.txt** or **https://kbmill.com/bills.json**.
 
@@ -44,4 +44,4 @@ GitHub fallback: `kbmill-brick-library/bricks/S4441_CREATE_AI_Act_119IS/`.
 ## Bad fit
 
 - “Did CREATE AI pass?” — `status.md` + verify Congress.gov  
-- House CREATE AI line-by-line — need H.R.2385 brick  
+- House CREATE AI line-by-line — need H.R.2385 package  

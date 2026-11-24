@@ -1,8 +1,8 @@
 # Architecture
 
-Architecture — plant boundaries, not a script — KBMill
-  - Payments: Sep 14
-      Invite coupons available · Workspace open
+Architecture — preparation boundaries, not a script — KBMill
+  - Payments: live
+      Pay on success · No training on your data · Workspace open
     
   
   
@@ -13,7 +13,7 @@ Architecture — plant boundaries, not a script — KBMill
         architecture
       
       
-      Enter the plant
+      Enter the programs that prepare the documents
     
   
 
@@ -27,18 +27,18 @@ Diligence · Level 3
 
       
 In plain English:
-        KBMill receives a bounded document pile, processes it in isolation,
+        KBMill receives a bounded document set of documents, processes it in isolation,
         removes unreliable material from the answer path, records what happened,
         and returns a package you can use without KBMill.
 
       
-KBMill performs corpus manufacture:
-        messy source documents → residual-honest knowledge bricks ready for retrieval.
+KBMill performs preparing your documents:
+        messy source documents → packages that list what was left out ready for retrieval.
         Unreliable parts are listed, not silently quoted as fact.
 
       
-What runs behind the hopper
-        states there is a plant.
+What runs behind the try on this site
+        states there is the programs that prepare the documents.
         This page is the artifact that kills “just a script” —
         system boundaries, real station names with failure modes attached,
         a closed fail path, and a snippet from a real package.
@@ -50,15 +50,15 @@ What runs behind the hopper
 ## System boundary (public-safe)
 
         
-[ Hopper / public door ]
+[ Try on this site / public door ]
         │
         ├─► Receive   — isolated per-job dir, idempotent, caps refuse before run
         ├─► Extract   — layout + table recovery + OCR trap handling
-        ├─► Structure — brick plan → build → link (composition, not mega-melt)
-        ├─► Package   — ZIP + residual board + SECURITY_REPORT + MILL_RECEIPT
+        ├─► Structure — package plan → build → link (composition, not mega-melt)
+        ├─► Package   — ZIP + list of what was left out + SECURITY_REPORT + MILL_RECEIPT
         │
         └─► 72h download window · fail closed · no charge on fail
-            = more copies of the same plant (commodity tower → heavier mirrors)
+            = more copies of the same preparation (commodity tower → heavier mirrors)
         
           Host owns the clock. Kitchen work can detach.
           Terminal envelope: done | failed | timeout.
@@ -68,21 +68,21 @@ What runs behind the hopper
 
       
         
-## Three mouths (same plant)
+## Three mouths (same preparation)
 
         
           
-            Factory — manufactures the package (brick).
+            Factory — manufactures the package (package).
 
-          - Constructor — federates a shelf: link related bricks;
+          - Constructor — federates a library: link related packages;
             open set stays small on purpose — composition, not one melt.
 
-          - Connect — serves one brick into your stack.
+          - Connect — serves one package into your stack.
 
         
         
 Vocabulary for diligence readers.
-          Implementation details of cutters and the closed magazine stay internal.
+          Implementation details of readers for one kind of page and the closed magazine stay internal.
 
       
 
@@ -93,7 +93,7 @@ Vocabulary for diligence readers.
         
 A script can do “extract PDF → chunk → embed.”
           A script does not carry years of trap handling and a closed fail class
-          that still authors a residual board when the model times out.
+          that still authors a list of what was left out when the model times out.
 
         
           - Receive
@@ -106,12 +106,12 @@ A script can do “extract PDF → chunk → embed.”
           - Extract
             Dual-path layout work, table recovery, OCR trap handling.
             Image-heavy manuals are a known failure class —
-            the plant is built to ship text-first packages plus a
+            the programs that prepare the documents is built to ship text-first packages plus a
             SECURITY_REPORT.md, not a silent dump of figure shells.
 
           - Structure
-            Plan bricks → build → link related packages.
-            Multi-brick programs are composition with an intentional small open set —
+            Plan packages → build → link related packages.
+            Multi-package programs are composition with an intentional small open set —
             not melting the estate into one unreliable mega-index.
             See packages, not monoliths.
 
@@ -119,7 +119,7 @@ A script can do “extract PDF → chunk → embed.”
             Deterministic portable ZIP: primary markdown, bundle_manifest.json,
             chunks.jsonl (with per-chunk content_hash),
             embeddings + provenance when produced, craft_brief.md,
-            residual / mute board (listed exclusions + muted chunk flags),
+            what was left out / mute board (listed exclusions + left out of search chunk flags),
             SECURITY_REPORT.md, MILL_RECEIPT.md.
 
         
@@ -131,19 +131,19 @@ A script can do “extract PDF → chunk → embed.”
 
         
 “On failure you are not charged” is table stakes.
-          The plant difference is a closed fail path:
+          The programs that prepare the documents difference is a closed fail path:
           fail once, cleanly; ship cue and fail class are enumerated;
-          the leave-behind still tells you what was muted or blocked.
+          the leave-behind still tells you what was left out of search or blocked.
           Failures on this door clear within 24 hours.
 
         
 One public trap class:
           figure-shell / image-only extracts.
           They look like “content” to a naive chunker and poison retrieval or training feed.
-          The plant mutes them and lists the mute —
+          The programs that prepare the documents passages left out of search them and lists the mute —
           see the snippet below from a real package
-          (public shelf lineage).
-          That class of trap is why “PyMuPDF + generic chunker” is not a plant.
+          (public library lineage).
+          That class of trap is why “PyMuPDF + generic chunker” is not the programs that prepare the documents.
 
       
 
@@ -152,8 +152,8 @@ One public trap class:
 ## Compiler proof — real package snippets
 
         
-Collapsed from a manufactured portable ZIP (US Army TM 11-666 lineage).
-          Open full samples on the public shelf.
+Collapsed from a prepared portable ZIP (US Army TM 11-666 lineage).
+          Open full samples on the public library.
 
         
 bundle_manifest.json (trimmed)
@@ -176,7 +176,7 @@ bundle_manifest.json (trimmed)
   },
   "exported_at": "2026-08-19T20:12:14.007320"
 }
-        Muted chunk flag (from chunks.jsonl)
+        Left out of search chunk flag (from chunks.jsonl)
 
         
 {
@@ -190,7 +190,7 @@ bundle_manifest.json (trimmed)
 }
         
           When an architect sees manifest + per-chunk hash + listed mute,
-          they are looking at a manufactured artifact — not a chat export.
+          they are looking at a prepared artifact — not a chat export.
 
       
 
@@ -199,7 +199,7 @@ bundle_manifest.json (trimmed)
 ## What this page deliberately does not publish
 
         
-          - Closed cutter magazine / enzyme internals
+          - Closed reader for one kind of page magazine / cleanup for one kind of document internals
 
           - Full operator SOP and agent loop budgets
 
@@ -207,7 +207,7 @@ bundle_manifest.json (trimmed)
 
         
         
-We show enough that a serious buyer believes manufacturing exists.
+We show enough that a serious buyer believes the preparation exists.
           We do not show enough that a serious engineer can stand up a twin from the website.
           Naming stations with failure modes attached raises the diligence bar for
           wrapper competitors — it does not ship them our edge-case code.
@@ -219,16 +219,16 @@ We show enough that a serious buyer believes manufacturing exists.
 ## Where to go next
 
         
-Behind the hopper
+Behind the try on this site
           ·
           Data boundaries
           ·
           Sample packages
           ·
-          Enter the plant
+          Enter the programs that prepare the documents
           ·
           /llms
 
 ---
 Canonical HTML: https://kbmill.com/architecture
-Public shelf: https://github.com/CMiller56/kbmill-brick-library
+Public library: https://github.com/CMiller56/kbmill-brick-library

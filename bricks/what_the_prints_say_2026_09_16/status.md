@@ -13,4 +13,4 @@
 | indexes | INDEX_BY_TYPE.md + instrument_indexes |
 | inclusion_register | included / excluded / unavailable |
 | watch_list | P0 Thune · P1 Kennedy kill-switch · P2 H.R.9340 Ratepayer · P3 RH/AIRIA |
-| debate_map | NOTE.md §4 (synthesis → shelf bricks) |
+| debate_map | NOTE.md §4 (synthesis → package in this librarys) |

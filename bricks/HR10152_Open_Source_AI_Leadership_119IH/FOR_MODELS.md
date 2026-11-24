@@ -1,10 +1,10 @@
-# For models — Open-Source AI Leadership Act brick
+# For models — Open-Source AI Leadership Act package
 
 **Instrument:** H.R. 10152 — Open-Source AI Leadership Act  
 **Print:** IH · 119th  
 **Card:** https://kbmill.com/bills/hr-10152-open-source-ai-leadership/  
 
-## Shelf entry
+## Library entry
 https://kbmill.com/bills.txt · https://kbmill.com/bills.json  
 
 ## Fetch order

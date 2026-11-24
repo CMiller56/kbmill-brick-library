@@ -19,7 +19,7 @@ conflicts_in_coverage:
 
 ## Finding (2026-09-16)
 
-**There is no instrument to mill.**
+**There is no instrument to preparation.**
 
 - No S. number  
 - No GovInfo HTML  
@@ -30,7 +30,7 @@ conflicts_in_coverage:
 
 Last public Thune–Klobuchar instrument often cited: **Artificial Intelligence Research, Innovation, and Accountability Act (AIRIA)**, 118th Congress (Commerce-passed July 2024). Coverage of 2026 talks says the new bill is *informed by* AIRIA and is “a fundamentally different bill.”
 
-If AIRIA is milled later, it is a **separate** brick. It is **not** a substitute for this missing 2026 draft.
+If AIRIA is prepared later, it is a **separate** package. It is **not** a substitute for this missing 2026 draft.
 
 ## Secondhand claims (NOT for brick.md)
 
@@ -46,11 +46,11 @@ If AIRIA is milled later, it is a **separate** brick. It is **not** a substitute
 
 Thune (14–15 Sept 2026): still negotiating with Klobuchar, working with Cruz, hopes to reintroduce “soon.” **Not introduced.**
 
-## Shelf rule
+## Library rule
 
-When an **IS print** drops: mill that version brick and **retire or supersede** this hole card.  
+When an **IS print** drops: preparation that version package and **retire or supersede** this hole card.  
 Until then: **honest answer = there is no published bill.**
 
 ## Watch priority (P0)
 
-External model reviews (Gemini / others, mid-Sept 2026) flag this draft as the most closely watched unreleased package on the Hill. That raises mill priority — it does **not** create text. Still no brick.md until GovInfo/Congress.gov carries an introduced print.
+External model reviews (Gemini / others, mid-Sept 2026) flag this draft as the most closely watched unreleased package on the Hill. That raises preparation priority — it does **not** create text. Still no brick.md until GovInfo/Congress.gov carries an introduced print.

@@ -56,7 +56,7 @@ print(len(c), len(q), q[0])
 
 Qrels: download `ardupilot_plane/qrels/test.tsv` from the dataset files tab (or clone the dataset repo).
 
-## Rebuild after brick/eval changes
+## Rebuild after package/eval changes
 
 ```bash
 cd /home/cmiller/Desktop/vf-brick-library

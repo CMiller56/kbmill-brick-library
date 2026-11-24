@@ -1,20 +1,20 @@
-# Bite — Legislative brick (US bills / public law)
+# Bite — Legislative package (US bills / public law)
 
 **Status:** Ready for next session (opened 2026-08-12)  
-**Product:** KBMill brick library · residual-honest packaging demo  
+**Product:** KBMill package library · a packaging demo that lists what was left out  
 **Depends on:** [BRICK_SPEC.md](../BRICK_SPEC.md) · composition lessons from [COMPOSITION_ArduPilot_Plane.md](../COMPOSITION_ArduPilot_Plane.md)  
 
 ---
 
 ## 1. Goal
 
-Manufacture **1–3** carefully versioned, residual-honest **US legislative text** bricks that show the packaging method transfers beyond:
+Prepare **1–3** carefully versioned **US legislative text** packages that list what was left out, and that show the packaging method transfers beyond:
 
 - clean ops wiki (ArduPilot Plane)
 - dense param tables (Plane_Params)
 - OCR history (Skylab)
 
-**One line:** *Bounded legislative snapshot + visible structure residual + not legal advice.*
+**One line:** *Bounded legislative snapshot + visible structure what was left out + not legal advice.*
 
 ---
 
@@ -23,7 +23,7 @@ Manufacture **1–3** carefully versioned, residual-honest **US legislative text
 | Pro | Note |
 |-----|------|
 | Clean rights | US government works → generally public domain in the US |
-| New residual profile | Cross-refs, definitions, amendment/strike language, nested titles/sections |
+| New what was left out profile | Cross-refs, definitions, amendment/strike language, nested titles/sections |
 | Domain transfer signal | Method not tuned only to manuals / OCR books |
 | Audience | Legal/policy RAG, civics tools, gov-facing systems — **if** framing stays technical |
 
@@ -53,21 +53,21 @@ Manufacture **1–3** carefully versioned, residual-honest **US legislative text
 
 - Bills chosen primarily for partisan controversy
 - “Latest everything” scraping
-- Partial downloads without stage/date residual
+- Partial downloads without stage/date what was left out
 - Multi-bill mega-melt without composition plan
 
-**Volume:** **1 brick first** (or one act + siblings only if composition is obvious). Cap at 3 for this campaign.
+**Volume:** **1 package first** (or one act + siblings only if composition is obvious). Cap at 3 for this campaign.
 
 ---
 
-## 5. Package requirements (every legislative brick)
+## 5. Package requirements (every legislative package)
 
 ### 5.1 LIBRARY_CARD (plain, loud)
 
-- Purpose: residual-honest offline retrieval of **this snapshot**
+- Purpose: offline retrieval of **this snapshot**, with a list of what was left out
 - Rights: US government work / public domain (US) + packaging attribution
 - **Version:** bill id, Congress, stage, official retrieval date/URL
-- Residual: structure noise, amendment language, what was muted
+- What was left out: structure noise, amendment language, what was left out of search
 - **Not legal advice. Not a substitute for counsel. Not current annotated operative law.**
 - Pair with ops-style demos only if retrieval smoke exists
 
@@ -76,12 +76,12 @@ Manufacture **1–3** carefully versioned, residual-honest **US legislative text
 ```text
 H.R. ____, ___th Congress — [as introduced | engrossed | enrolled | Public Law ___-___]
 Retrieved: YYYY-MM-DD from [URL]
-Brick freeze: same date unless re-manufacture
+Package freeze: same date unless prepared again
 ```
 
-### 5.3 Residual honesty targets
+### 5.3 What was left out targets
 
-Mute or residual-tag when justified:
+Mute or what was left out-tag when justified:
 
 - Pure TOC / navigation chrome (if extract noise)
 - Duplicate front matter
@@ -92,7 +92,7 @@ Mute or residual-tag when justified:
 
 ### 5.4 Composition
 
-- One bill/act = one brick unless multi-volume edition forces split (§7a BRICK_SPEC)
+- One bill/act = one package unless multi-volume edition forces split (§7a BRICK_SPEC)
 - Optional later: “definitions” vs “operative titles” only if structure is obvious — not to dodge size
 
 ---
@@ -102,13 +102,13 @@ Mute or residual-tag when justified:
 | # | Deliverable | Done when |
 |---|-------------|-----------|
 | 1 | Source chosen + stage/date locked | Written on card |
-| 2 | Corpus ingest → brick (Pro manufacture or documented path) | Portable ZIP + card |
-| 3 | Residual notes on card | Specific, not boilerplate |
+| 2 | Documents ingest → package (Pro preparation or documented path) | Portable ZIP + card |
+| 3 | What was left out notes on card | Specific, not boilerplate |
 | 4 | Optional: 8–12 query retrieval smoke | Same pattern as Params demo |
 | 5 | Library README / catalog row | Linked |
 | 6 | Optional HF config | Only after smoke is green |
 
-**Non-goals this bite:** live feed, multi-Congress corpus, HF before smoke, political commentary.
+**Non-goals this bite:** live feed, multi-Congress documents, HF before smoke, political commentary.
 
 ---
 
@@ -116,7 +116,7 @@ Mute or residual-tag when justified:
 
 1. Pick **one** bill/act with boring-but-structural interest (or a short public law).  
 2. Download official text; record URL + stage + date.  
-3. Manufacture brick; residual craft.  
+3. Preparation package; what the read left out.  
 4. LIBRARY_CARD with legal disclaimers.  
 5. Thin retrieval demo if time.  
 6. Catalog + README pointer.  
@@ -127,11 +127,11 @@ Bill shortlist for the session is **operator choice** at start (structure first)
 
 ## 8. Success criteria
 
-- Someone can open the brick and see **versioned legislative snapshot**, not “the law.”  
-- Residual challenges of legislative structure are **visible**.  
+- Someone can open the package and see **versioned legislative snapshot**, not “the law.”  
+- What was left out challenges of legislative structure are **visible**.  
 - Framing stays **packaging method**, not advocacy.  
 - Portable ZIP loads without Pro.
 
 ---
 
-*Campaign: residual-honest domain transfer · Not a Congress mirror · Snapshot only · Not legal advice.*
+*Campaign: domain transfer that lists what was left out · Not a Congress mirror · Snapshot only · Not legal advice.*

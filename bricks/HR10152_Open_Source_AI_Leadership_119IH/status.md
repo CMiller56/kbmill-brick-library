@@ -1,7 +1,7 @@
 # Status sidecar — H.R. 10152
 
-**Brick:** https://kbmill.com/bills/hr-10152-open-source-ai-leadership/  
-**Print in brick:** IH  
+**Package:** https://kbmill.com/bills/hr-10152-open-source-ai-leadership/  
+**Print in package:** IH  
 
 ## As of 2026-09-16 (KBMill)
 

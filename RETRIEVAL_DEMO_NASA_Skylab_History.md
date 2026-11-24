@@ -1,32 +1,32 @@
 # Look, don't trust me — NASA_Skylab_History_Living_Working_Space retrieval demo
 
-**Brick:** [`NASA_Skylab_History_Living_Working_Space`](bricks/NASA_Skylab_History_Living_Working_Space/)  
+**Package:** [`NASA_Skylab_History_Living_Working_Space`](bricks/NASA_Skylab_History_Living_Working_Space/)  
 **Generated:** 2026-10-02  
-**Method:** cosine top-3 over brick embeddings (nomic-embed-text v1.5); query embed with `search_query:` prefix via EmbeddingSystem
+**Method:** cosine top-3 over package embeddings (nomic-embed-text v1.5); query embed with `search_query:` prefix via EmbeddingSystem
 
-This page is a **published, verifiable demonstration** that the brick retrieves real content — not a marketing claim.
+This page is a **published, verifiable demonstration** that the package retrieves real content — not a marketing claim.
 
 ## What this is (and is not)
 
 | This demo shows | This demo is not |
 |----------------|------------------|
-| **15 real questions** run against the **published brick embeddings** | An LLM “chat” transcript (no model invented these excerpts) |
+| **15 real questions** run against the **published package embeddings** | An LLM “chat” transcript (no model invented these excerpts) |
 | **Top-3 hits** with **cosine score**, **chunk id**, **heading**, and **excerpt** | A guarantee of perfect answers or formal citation |
-| Evidence you can **re-run yourself** after unzipping the brick | A substitute for reading the original NASA history |
+| Evidence you can **re-run yourself** after unzipping the package | A substitute for reading the original NASA history |
 
 Anyone with the portable ZIP + the same embed model can reproduce these rankings.
 
 Machine-readable twin: [`demos/nasa_skylab_history_eval.json`](demos/nasa_skylab_history_eval.json).
 
-Paper-capture OCR history after residual craft (post-promote soft-hyphen, figure magazine). Retrieval is text-first; figure plates may be slimmed from the portable ZIP for gallery size.
+Paper-capture OCR history after what the read left out (post-promote soft-hyphen, figure magazine). Retrieval is text-first; figure plates may be slimmed from the portable ZIP for gallery size.
 
-**Package this ranking used:** 1260 chunks, 120 muted, 1140 eligible. Muted chunks are not ranked.
+**Package this ranking used:** 1260 chunks, 120 left out of search, 1140 eligible. Left out of search chunks are not ranked.
 
 ## How to re-run (reproduce)
 
 1. Download the portable ZIP under [`NASA_Skylab_History_Living_Working_Space`](bricks/NASA_Skylab_History_Living_Working_Space/) and unzip.
 2. Load `embeddings.npy` + chunk list from `kb.json` / `chunks.jsonl`.
-3. Embed each question with **nomic-embed-text** v1.5 using the brick’s **query** task prefix (`search_query: `).
+3. Embed each question with **nomic-embed-text** v1.5 using the package’s **query** task prefix (`search_query: `).
 4. Cosine-rank against the eligible rows (skip `muted` / `exclude_from_rag`); compare top hits to the tables below.
 
 Scores below are **cosine similarity** (higher is better). Excerpts are truncated source text from the hit chunk — not model paraphrases.
@@ -215,4 +215,4 @@ Scores below are **cosine similarity** (higher is better). Excerpts are truncate
 
 ---
 
-*Generated 2026-10-02 from the published ZIP embeddings (nomic-embed-text v1.5, `search_query:` prefix). Residual craft notes live on the brick card.*
+*Generated 2026-10-02 from the published ZIP embeddings (nomic-embed-text v1.5, `search_query:` prefix). What was left out craft notes live on the package card.*

@@ -1,4 +1,4 @@
-# AI bills comparison v0 — published KBMill shelf only
+# AI bills comparison v0 — published KBMill library only
 
 **Generated:** 2026-09-16 (schema_v3: section cites + bill families) · **Synthesis** (not USG text)  
 **Rule:** Distinguish **topic presence** from **policy mechanism**.  
@@ -7,7 +7,7 @@
 
 ## Instruments in this compare
 
-| Brick slug | Bill | Print | Short title | Sponsors (intro) | Primary mechanism (one line) | Tags |
+| Package slug | Bill | Print | Short title | Sponsors (intro) | Primary mechanism (one line) | Tags |
 |---|---|---|---|---|---|---|
 | [s-2938-ai-risk-evaluation](https://kbmill.com/bills/s-2938-ai-risk-evaluation/) | S. 2938 | IS 2025-09-29 | AI Risk Evaluation Act of 2025 | Hawley, Blumenthal | **DOE program** offers standardized/classified testing & evaluation of “advanced AI systems”; informs Congress | `model_evaluations` `compute` `national_security` |
 | [s-5061-secure-ai-development](https://kbmill.com/bills/s-5061-secure-ai-development/) | S. 5061 | IS 2026-07-21 | Secure A.I. Development Act of 2026 | Warner | **Incident taxonomy + tracking/registry** path (incl. frontier-model registry language at NIST Director) | `safety_incidents` `security_incidents` `frontier_models` `transparency` |
@@ -37,7 +37,7 @@ Cells are **claims + cites**. Open the named `brick.md` and verify the section b
 | **Preemption** | Silent / not headline | Silent / not headline | Silent / not headline | Relationship to state laws — **SEC. 9** | Silent / not headline | Silent / not headline |
 | **Research vs regulation** | Evidence for oversight options — **SEC. 2**, **SEC. 5** | Incident governance — **SEC. 3–4** | Capacity-building — **SEC. 2** | Direct frontier oversight — **SEC. 4–5** | Industrial-policy support — **SEC. 2** | Operational control / emergency corrections — **SEC. 2** |
 
-### Extended shelf (same audit rule)
+### Extended library (same audit rule)
 
 | Issue | H.R. 9477 (`119-hr-9477-ih`) | H.R. 5388 (`119-hr-5388-ih`) | H.R. 9442 / S. 4214 (`119-hr-9442-ih` / `119-s-4214-is`) | H.R. 2385 (`119-hr-2385-ih`) |
 |---|---|---|---|---|
@@ -48,19 +48,19 @@ Cells are **claims + cites**. Open the named `brick.md` and verify the section b
 | **Enforcement** | Penalty / compel language — **SEC. 2** | Moratorium on state enforcement — **SEC. 6** | Export controls + reporting — **SEC. 4** | Program establishment — **SEC. 3** |
 | **Preemption** | Silent / not headline | **Center** — **SEC. 6** (carve-outs same section) | Not state-AI-law preemption | Silent / not headline |
 
-Machine copy of cites: each brick’s `section_cites` in `/bills.json`. Families: `bill_families`.
+Machine copy of cites: each package’s `section_cites` in `/bills.json`. Families: `bill_families`.
 
 ## Version families (do not silently merge)
 
-| bill_family | On shelf | Not on shelf / caution |
+| bill_family | On library | Not on library / caution |
 |---|---|---|
-| `CREATE_AI_2025` | `119-hr-2385-ih`, `119-s-4441-is` (companions) | `119-hr-2385-rh` exists on GovInfo — **IH_only** on this shelf |
-| `AI_DATA_CENTER_MORATORIUM_2026` | `119-hr-9442-ih`, `119-s-4214-is` | Quote each chamber’s brick separately |
-| Others | Single introduced print each | See `comparison_status` on the brick |
+| `CREATE_AI_2025` | `119-hr-2385-ih`, `119-s-4441-is` (companions) | `119-hr-2385-rh` exists on GovInfo — **IH_only** on this library |
+| `AI_DATA_CENTER_MORATORIUM_2026` | `119-hr-9442-ih`, `119-s-4214-is` | Quote each chamber’s package separately |
+| Others | Single introduced print each | See `comparison_status` on the package |
 
 ## Topic presence ≠ same policy
 
-| Shared topic word | Different mechanisms on this shelf |
+| Shared topic word | Different mechanisms on this library |
 |---|---|
 | “Evaluation” / “testing” | S. 2938 = DOE-run evaluation program. FRONTIER = developer duties + licensed IVOs. Not the same. |
 | “Frontier model” | S. 5061 uses registry language. FRONTIER defines frontier model + developer tiers + IVO oversight. |
@@ -71,7 +71,7 @@ Machine copy of cites: each brick’s `section_cites` in `/bills.json`. Families
 
 ## Section-level schema (partially filled in v0.1)
 
-Matrix rows above + per-brick `section_cites` in `/bills.json` are the first pass. Fuller per-section records still reserved:
+Matrix rows above + per package `section_cites` in `/bills.json` are the first pass. Fuller per-section records still reserved:
 
 ```text
 bill_id:
@@ -91,7 +91,7 @@ source_location:   # brick slug + heading
 ## Honest limits (GPT-6.6 / Grok)
 
 - **Not** a representative sample of all congressional AI legislation.  
-- **No** full text history yet (IH/IS only per brick; RH for H.R. 2385 not milled).  
+- **No** full text history yet (IH/IS only per package; RH for H.R. 2385 not prepared).  
 - Section cites cover the **mechanism matrix**, not every operative subsection.  
 - Executive orders / rules / opinions are **separate instrument classes** (indexes reserved empty).  
 - Compare and the workbench note are **synthesis** — not statute.
@@ -122,7 +122,7 @@ source_location:   # brick slug + heading
 
 Do not treat “incident” language as one mechanism.
 
-**Watch (not on shelf):** mid-Sept 2026 press describes a **Kennedy** Senate unanimous-consent “kill switch” idea framed as **company-held**, not government-held. That is a different mechanism from H.R. 9917’s DHS path — do not merge. No milled Senate print until an S. number + GovInfo HTML exist (`watch_list` in `/bills.json`).
+**Watch (not on library):** mid-Sept 2026 press describes a **Kennedy** Senate unanimous-consent “kill switch” idea framed as **company-held**, not government-held. That is a different mechanism from H.R. 9917’s DHS path — do not merge. No prepared Senate print until an S. number + GovInfo HTML exist (`watch_list` in `/bills.json`).
 
 
 ## Preemption / uniformity contrast (H.R. 5388 vs FRONTIER)
@@ -146,7 +146,7 @@ Do not treat all “preemption” language as identical.
 | **Agencies** | Commerce (exports), Energy (reports) | White House Action Plan to Congress |
 | **Normalized actions** | `imposes_infrastructure_moratorium`, `imposes_export_controls`, `mandates_reporting` | `limits_state_regulation`, `mandates_reporting` |
 
-Do not conflate “moratorium” language across these bricks.
+Do not conflate “moratorium” language across these packages.
 
 
 ## CREATE AI companions (House IH vs Senate IS)
@@ -155,6 +155,6 @@ Do not conflate “moratorium” language across these bricks.
 |---|---|---|
 | **Mechanism** | Establish **NAIRR** research resource | Establish **NAIRR** (Senate print) |
 | **Normalized actions** | `authorizes_research`, `creates_federal_office_or_program`, `protects_research_or_public_interest_use` | same family |
-| **Version caution** | House **RH/substitute exists** on GovInfo — not this brick | IS only on shelf |
-| **Use** | Quote House IH from hr-2385 brick; Senate from s-4441 brick |
+| **Version caution** | House **RH/substitute exists** on GovInfo — not this package | IS only on library |
+| **Use** | Quote House IH from hr-2385 package; Senate from s-4441 package |
 

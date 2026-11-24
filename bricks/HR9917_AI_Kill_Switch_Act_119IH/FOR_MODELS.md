@@ -1,4 +1,4 @@
-# For models — AI Kill Switch Act brick
+# For models — AI Kill Switch Act package
 
 **Instrument:** H.R. 9917 — AI Kill Switch Act · **IH**  
 **Card:** https://kbmill.com/bills/hr-9917-ai-kill-switch/  

@@ -1,8 +1,8 @@
-# Getting started — drop in a brick (5–15 minutes)
+# Getting started — open a package (5–15 minutes)
 
 No account. No cloud dependency. Chat LLM is **not** bundled.
 
-## 1. Pick a brick
+## 1. Pick a package
 
 | If you want… | Start with |
 |--------------|------------|
@@ -11,7 +11,7 @@ No account. No cloud dependency. Chat LLM is **not** bundled.
 | Protocol | **MAVLink**, **DroneCAN**, **UAVCAN_cvra** |
 | Technical PDF paper | **[Advanced_Rockets](bricks/Advanced_Rockets/)** |
 
-Index: [`catalog.json`](catalog.json). Rights + residual: each brick’s `LIBRARY_CARD.md`.
+Index: [`catalog.json`](catalog.json). Rights + what was left out: each package’s `LIBRARY_CARD.md`.
 **Contract:** [BRICK_SPEC.md](BRICK_SPEC.md).
 
 ## 2. Unzip
@@ -43,31 +43,31 @@ rg -n "FBWA|first flight" chunks.jsonl | head
 
 Good for reading and grep. No semantic ranking.
 
-## 3c. Semantic rank / RAG without the mill runtime
+## 3c. Semantic rank / RAG without running the programs
 
-Same embed family as the brick (**nomic-embed-text**, 768-d). See **[PORTABILITY.md](PORTABILITY.md)** for a minimal cosine sketch.
+Same embed family as the package (**nomic-embed-text**, 768-d). See **[PORTABILITY.md](PORTABILITY.md)** for a minimal cosine sketch.
 
 **RAG path honesty:** skip chunks with `exclude_from_rag: true` or `muted: true` (figure-shell / imprint debris). Your ranker should filter them the same way a production loader would.
 
-## 3d. Optional — KBMill plant operators only
+## 3d. Optional — KBMill people running the programs only
 
-If you already run **KBMill plant tooling** locally, Connect is an optional **read-only** MCP surface. Strangers do **not** need this — use §3a–3c.
+If you already run **KBMill the programs** locally, Connect is an optional **read-only** MCP surface. Strangers do **not** need this — use §3a–3c.
 
-There is **no** public `pip install` Connect package. Unpack the ZIP first. Exact CLI/module paths ship with the plant install docs — not repeated here so public copy stays **KBMill-only**.
+There is **no** public `pip install` Connect package. Unpack the ZIP first. Exact CLI/module paths ship with the install of the programs docs — not repeated here so public copy stays **KBMill-only**.
 
 ## 4. Read craft notes first
 
 | File | Why |
 |------|-----|
-| `LIBRARY_CARD.md` (beside the zip) | Purpose, rights, residual one-liner |
+| `LIBRARY_CARD.md` (beside the zip) | Purpose, rights, one line on what was left out |
 | `HANDOFF_README.md` (inside zip) | Operator bar, cleanliness |
-| `craft_brief.md` (if present) | Answer policy for this brick |
+| `craft_brief.md` (if present) | Answer policy for this package |
 
 ## 5. Feedback (this is the point)
 
 Open an [Issue](https://github.com/CMiller56/kbmill-brick-library/issues) with:
 
-1. Brick name  
+1. Package name  
 2. Query  
 3. Expected vs got (chunk id / heading if possible)  
 4. Loader (Connect / custom / Markdown only)
@@ -76,7 +76,7 @@ Template: [`.github/ISSUE_TEMPLATE/brick_feedback.md`](.github/ISSUE_TEMPLATE/br
 
 Honest criticism beats polite praise. Packs get re-cut as the factory improves.
 
-## Shelf map (ArduPilot family)
+## The set (ArduPilot family)
 
 ```text
 ArduPilot_Plane          ← ops / first flight / modes
@@ -87,8 +87,8 @@ CubePilot_FC             ← hardware
 DroneCAN / UAVCAN_cvra   ← bus protocols
 ```
 
-Compose multiple bricks for a vehicle stack — one zip is not the entire wiki.
+Compose multiple packages for a vehicle stack — one zip is not the entire wiki.
 
 ## What is *not* published here
 
-Commercial textbooks (e.g. radar handbooks dogfooded privately for stress) and customer bricks stay private. The front-page hard-corpus screenshot shows **difficulty**, not a downloadable commercial book.
+Commercial textbooks (e.g. radar handbooks dogfooded privately for stress) and customer packages stay private. The front-page a hard read of the scan screenshot shows **difficulty**, not a downloadable commercial book.

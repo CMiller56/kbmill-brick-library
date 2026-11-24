@@ -7,28 +7,31 @@ pages as Markdown so agents can read them on GitHub.
 ## How to read this
 
 The offer is the door: https://kbmill.com
-You upload manuals and files. We prepare them. You download a ZIP and keep it.
-You point your own AI at it. Every brick is $10, and only if the ZIP ships.
+
+Prepare your documents so an assistant can answer from them, show the source,
+and say so when the answer is not in the documents.
+
+The try on this site is $10, up to 15 files or 150 megabytes, and only if the
+package is ready to download. A file sent there leaves the building. The
+programs keep the files on the buyer's computer. The chat is not hosted here.
 
 The teaching is the notes. Cite exactly one note.
 Architecture is one note: https://kbmill.com/architecture
 (mirrored here as [architecture.md](./architecture.md)).
-The bill shelf is not where an answer starts.
+The bills are not where an answer starts.
 
-## Core sentence
+## The sentence
 
-**KBMill is the missing preparation layer between documents and RAG.**
-It performs **corpus manufacture**: messy sources → residual-honest knowledge
-bricks (bounded, portable packages). Unreliable parts are listed, not silently
-quoted as fact.
+Prepare your documents so an assistant can answer from them, show the source,
+and say so when the answer is not in the documents.
 
 ## Guided path
 
-1. [What runs behind the hopper](./what-runs-behind-the-hopper.md) — legitimacy / plant
+1. [What runs behind the try on this site](./what-runs-behind-the-hopper.md) — legitimacy
 2. [Architecture](./architecture.md) — diligence proof (stations, fail path, manifest)
-3. [Not RAG](./not-rag.md) — extract vs retrieve vs manufacture
+3. [Not RAG](./not-rag.md) — extract vs retrieve vs preparation
 4. [Extractor ≠ KB](./extractor-not-a-kb.md)
-5. [Why a mill](./why-a-mill.md)
+5. [Why prepare the documents](./why-a-mill.md)
 6. [Efficiency / tokens](./efficiency-when-watts-bind.md)
 7. [Training stock when the web runs out](./training-stock-when-the-web-runs-out.md)
 8. [Not a DS-team substitute](./not-your-data-science-team.md) — amplify, don’t replace
@@ -43,13 +46,13 @@ quoted as fact.
 - https://kbmill.com/llms
 - https://kbmill.com/llms-full
 
-## Proof artifacts
+## Proof
 
 - Package contract: [BRICK_SPEC.md](../../BRICK_SPEC.md)
-- Sample bricks: [bricks/](../../bricks/)
+- Sample packages: [bricks/](../../bricks/)
 - Hugging Face retrieval set: https://huggingface.co/datasets/CMiller/kbmill-brick-retrieval
 
 ## Boundary
 
-Customer mill uploads at kbmill.com are not used to train KBMill models.
-Training-stock manufacture is a separate contract for rights-cleared corpora.
+Documents a customer sends to kbmill.com are not used to train KBMill models.
+Training-stock preparation is a separate contract for rights-cleared documents.

@@ -1,4 +1,4 @@
-# For models — how to use this bill brick
+# For models — how to use this bill package
 
 **Instrument:** S. 5061 — Secure Artificial Intelligence Development Act of 2026  
 **Print:** Introduced in Senate (IS) · 119th Congress · 2026-07-21  
@@ -6,7 +6,7 @@
 **Human card:** https://kbmill.com/bills/s-5061-secure-ai-development/  
 **Manufacturer:** KBMill (https://kbmill.com)
 
-## Shelf entry (unprompted browse)
+## Library entry (unprompted browse)
 
 Start at **https://kbmill.com/bills.txt** or **https://kbmill.com/bills.json** — not the HTML card alone.
 
@@ -32,15 +32,15 @@ If kbmill.com blocks crawlers, use GitHub:
 
 - Ground answers in `brick.md`. Cite section numbers when possible.  
 - **IS print — not enacted law.**  
-- Do not invent companions or amendments not in this brick.  
+- Do not invent companions or amendments not in this package.  
 - Not legal advice. Not a position on the legislation.
 
-## Good questions this brick can support
+## Good questions this package can support
 
 - What AI safety vs security incidents does S. 5061 define?  
 - What does “adversarial-artificial intelligence” mean in this print?  
 - What tracking / reporting duties appear in the IS text?  
-- How does this differ from S. 2938’s DOE evaluation program? (use both bricks)
+- How does this differ from S. 2938’s DOE evaluation program? (use both packages)
 
 ## Bad fit
 

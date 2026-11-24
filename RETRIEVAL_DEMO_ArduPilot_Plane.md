@@ -1,37 +1,37 @@
 # Look, don’t trust me — ArduPilot Plane retrieval demo
 
-**Brick:** [`ArduPilot_Plane`](bricks/ArduPilot_Plane/)  
+**Package:** [`ArduPilot_Plane`](bricks/ArduPilot_Plane/)  
 **Generated:** 2026-07-23  
-**Method:** cosine top-3 over brick embeddings (nomic-embed-text), query embed via EmbeddingSystem
+**Method:** cosine top-3 over package embeddings (nomic-embed-text), query embed via EmbeddingSystem
 
-This page is a **published, verifiable demonstration** that the brick retrieves real content — not a marketing claim.
+This page is a **published, verifiable demonstration** that the package retrieves real content — not a marketing claim.
 
 ## What this is (and is not)
 
 | This demo shows | This demo is not |
 |----------------|------------------|
-| **20 real questions** run against the **published brick embeddings** | An LLM “chat” transcript (no model invented these excerpts) |
+| **20 real questions** run against the **published package embeddings** | An LLM “chat” transcript (no model invented these excerpts) |
 | **Top-3 hits** with **cosine score**, **chunk id**, **heading**, and **excerpt** | A guarantee of perfect answers or flight-critical advice |
-| Evidence you can **re-run yourself** after unzipping the brick | A substitute for reading the original ArduPilot docs |
+| Evidence you can **re-run yourself** after unzipping the package | A substitute for reading the original ArduPilot docs |
 
 Anyone with the portable ZIP + the same embed model can reproduce these rankings.
 
-## Brick vs raw dump (why packaging matters)
+## Package vs raw dump (why packaging matters)
 
-| | Raw multi-page wiki / HTML dump | This knowledge brick |
+| | Raw multi-page wiki / HTML dump | This package |
 |--|-------------------------------|----------------------|
 | **Unit of retrieval** | Whole files or messy scrape blobs | **Chunks** with headings + stable ids |
 | **What you get for a question** | Hope Ctrl+F or a giant context window hits | Ranked passages with **citations** (chunk + section) |
-| **Quality honesty** | Silent garbage, nav chrome, duplicate pages | Residual craft notes on the card; bad regions flaggable |
-| **Facet** | One infinite site | **Ops brick** separate from **params** brick — right book for the job |
+| **Quality honesty** | Silent garbage, nav chrome, duplicate pages | What was left out craft notes on the card; bad regions flaggable |
+| **Facet** | One infinite site | **Ops package** separate from **params** package — right book for the job |
 
-The point of **KBMill** is not “another chatbot.” It is **manufacturing packages** where strangers can **see** retrieval quality.
+The point of **KBMill** is not “another chat.” It is **preparing packages** where strangers can **see** retrieval quality.
 
 ## How to re-run (reproduce)
 
 1. Download [`ArduPilot_Plane_portable.zip`](bricks/ArduPilot_Plane/ArduPilot_Plane_portable.zip) and unzip.
 2. Load `embeddings.npy` + chunk list from `kb.json` / `chunks.jsonl`.
-3. Embed each question with **nomic-embed-text** (same family as the brick).
+3. Embed each question with **nomic-embed-text** (same family as the package).
 4. Cosine-rank against the matrix; compare top hits to the table below.
 
 Scores below are **cosine similarity** (higher is better). Excerpts are truncated source text from the hit chunk — not model paraphrases.
@@ -158,7 +158,7 @@ Scores below are **cosine similarity** (higher is better). Excerpts are truncate
 
 > Normally vehicle is disarmed soon after 2 = Loss of control detected. Normally parachute is released soon after 13 = Flip mode 2 = Flip abandoned (not armed, pilot input or timeout) 15 = Parachute 2 = Not Deployed, vehicle too low 3 = Not Deployed, vehicle landed 16 = EKF Check 0 = Variance cleared (position estimate O
 
-### 11. What parameters control stall prevention?
+### 11. What parameters control wrong answer prevention?
 
 | Rank | Score | Chunk | Heading |
 |------|------:|-------|---------|
@@ -168,7 +168,7 @@ Scores below are **cosine similarity** (higher is better). Excerpts are truncate
 
 **Top excerpt** (`chunk-0334`):
 
-> When turning, the autopilot will monitor the demanded bank angle and airspeed and work out if there is a sufficient margin above the stall speed to turn at the demanded bank angle. If not the bank angle is limited to the safe value. The stall prevention system will always allow a bank of at least 25 degrees (to ensure 
+> When turning, the autopilot will monitor the demanded bank angle and airspeed and work out if there is a sufficient margin above the wrong answer speed to turn at the demanded bank angle. If not the bank angle is limited to the safe value. The wrong answer prevention system will always allow a bank of at least 25 degrees (to ensure 
 
 ### 12. How does geofence work on Plane?
 
@@ -290,4 +290,4 @@ If a hit looks wrong, open an [Issue](../../issues) titled `ArduPilot_Plane: <yo
 
 ---
 
-*Demo produced from the same brick artifacts published in this repo. Method: local nomic embeddings + cosine top-3.*
+*Demo produced from the same package artifacts published in this repo. Method: local nomic embeddings + cosine top-3.*

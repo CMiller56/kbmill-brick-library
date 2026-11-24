@@ -1,6 +1,6 @@
 # UAVCAN (CVRA / legacy facet)
 
-**Brick id:** `UAVCAN_cvra`  
+**Package id:** `UAVCAN_cvra`  
 **Chunks:** 41  
 **Package:** `UAVCAN_cvra_portable.zip` (~209 KB)
 
@@ -14,24 +14,24 @@ Protocol developers.
 
 ## Snapshot (critical for this domain)
 
-Corpus packaged **2026-07-18** from structured UAVCAN/CVRA MD. Legacy-oriented; not full UAVCAN v1 universe.
+Documents packaged **2026-07-18** from structured UAVCAN/CVRA MD. Legacy-oriented; not full UAVCAN v1 universe.
 
 ## Export / quality gate (what “waived” meant)
 
-Soft residual (non-blocking).
+Soft what was left out (non-blocking).
 
 Internal Job C soft-gate language is **not** a silent pass. If a card previously said only `Export gate waived: True` without explanation, treat that as insufficient — this section replaces it.
 
-## Known limits / residual (specific)
+## Known limits / what was left out (specific)
 
-- Small brick — incomplete vs modern UAVCAN/DroneCAN full surface.
-- Prefer DroneCAN brick for current bus work unless you know you need this facet.
+- Small package — incomplete vs modern UAVCAN/DroneCAN full surface.
+- Prefer DroneCAN package for current bus work unless you know you need this facet.
 
 ## License / rights
 
 **Upstream:** UAVCAN / CVRA materials under their respective licenses — verify.
 
-**This brick:** Derived package; attribution required. Not an official UAVCAN distribution.
+**This package:** Derived package; attribution required. Not an official UAVCAN distribution.
 
 ## How to use (portable — not VF-only)
 
@@ -43,7 +43,7 @@ Internal Job C soft-gate language is **not** a silent pass. If a card previously
 3. Read **Known limits** and **Snapshot** first.
 4. Chat LLM is **not** bundled.
 
-**Reproducible quality check:** [RETRIEVAL_DEMO_ArduPilot_Plane.md](../../RETRIEVAL_DEMO_ArduPilot_Plane.md) (flagship Plane brick).
+**Reproducible quality check:** [RETRIEVAL_DEMO_ArduPilot_Plane.md](../../RETRIEVAL_DEMO_ArduPilot_Plane.md) (flagship Plane package).
 
 
 ## Feedback (one channel)
@@ -52,9 +52,9 @@ Open an **Issue on this repository** (`vf-brick-library`), title: `<BrickName>: 
 
 Include: question asked, what you expected, chunk id if you have one. That is how re-cuts happen.
 
-Do **not** use the private Pro monorepo for public brick feedback.
+Do **not** use the private Pro monorepo for public package feedback.
 
-## Known limits / residual honesty
+## Known limits / what was left out
 
 - Recut 2026-08-19: outline 17/22 (chunk_headings); SECURITY_REPORT.md in ZIP
 

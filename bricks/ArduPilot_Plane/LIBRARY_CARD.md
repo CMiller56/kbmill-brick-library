@@ -1,6 +1,6 @@
 # ArduPilot Plane (operations)
 
-**Brick id:** `ArduPilot_Plane`  
+**Package id:** `ArduPilot_Plane`  
 **Chunks:** 335  
 **Package:** `ArduPilot_Plane_portable.zip` (~1472 KB)
 
@@ -14,13 +14,13 @@ ArduPilot tinkerers, GCS users, restricted-environment integrators who need offl
 
 ## Snapshot (critical for this domain)
 
-Corpus packaged **2026-07-18** from a local mirror of ArduPilot Plane–style documentation (wiki/HTML → structured MD). **Not pinned to a single Plane firmware tag** — parameter numbers and mode behavior can differ by release; verify critical values against the docs for *your* Plane version.
+Documents packaged **2026-07-18** from a local mirror of ArduPilot Plane–style documentation (wiki/HTML → structured MD). **Not pinned to a single Plane firmware tag** — parameter numbers and mode behavior can differ by release; verify critical values against the docs for *your* Plane version.
 
 ## Export / quality gate (what “waived” meant)
 
 Recut **2026-08-17:** wiki nav chrome stripped (Commercial Support / Stores prefixes); headings propagated by source file; false “math garble” on param/mode tables and GCS logs suppressed. Ship check **ready_to_ship**. Still **not** flight-certified.
 
-## Known limits / residual (specific)
+## Known limits / what was left out (specific)
 
 - This is the **ops facet** — for parameters use `ArduPilot_Plane_Params`.
 - Wiki HTML can still leave thin sections or wrap artifacts; if a hit looks like menu noise, open an issue.
@@ -31,7 +31,7 @@ Recut **2026-08-17:** wiki nav chrome stripped (Commercial Support / Stores pref
 
 **Upstream:** ArduPilot documentation is generally offered under **Creative Commons Attribution-ShareAlike** (CC BY-SA; confirm current deed on the ArduPilot wiki / docs site).
 
-**This brick (derived package):** Text content in the ZIP is a **transformed, attributed derivation** of that documentation for offline retrieval. Redistribution of this package should preserve **attribution to the ArduPilot project and original authors** and respect **ShareAlike** for the documentation content. Embeddings and packaging structure are KBMill brick format, not a claim of ownership over ArduPilot text.
+**This package (derived package):** Text content in the ZIP is a **transformed, attributed derivation** of that documentation for offline retrieval. Redistribution of this package should preserve **attribution to the ArduPilot project and original authors** and respect **ShareAlike** for the documentation content. Embeddings and packaging structure are KBMill package format, not a claim of ownership over ArduPilot text.
 
 **Not affiliated with or endorsed by** the ArduPilot project.
 
@@ -45,7 +45,7 @@ Recut **2026-08-17:** wiki nav chrome stripped (Commercial Support / Stores pref
 3. Read **Known limits** and **Snapshot** first.
 4. Chat LLM is **not** bundled.
 
-**Reproducible quality check:** [RETRIEVAL_DEMO_ArduPilot_Plane.md](../../RETRIEVAL_DEMO_ArduPilot_Plane.md) (flagship Plane brick).
+**Reproducible quality check:** [RETRIEVAL_DEMO_ArduPilot_Plane.md](../../RETRIEVAL_DEMO_ArduPilot_Plane.md) (flagship Plane package).
 
 
 ## Feedback (one channel)
@@ -54,9 +54,9 @@ Open an **Issue on this repository** (`vf-brick-library`), title: `<BrickName>: 
 
 Include: question asked, what you expected, chunk id if you have one. That is how re-cuts happen.
 
-Do **not** use the private Pro monorepo for public brick feedback.
+Do **not** use the private Pro monorepo for public package feedback.
 
-## Known limits / residual honesty
+## Known limits / what was left out
 
 - Recut 2026-08-19: outline 121/199 (chunk_headings); SECURITY_REPORT.md in ZIP
 

@@ -1,4 +1,4 @@
-# Residual board — HR9442_AI_Data_Center_Moratorium_119IH
+# What was left out — HR9442_AI_Data_Center_Moratorium_119IH
 
 Status: **success** · quality **1.0** · ship_cue **ready_to_ship**
 

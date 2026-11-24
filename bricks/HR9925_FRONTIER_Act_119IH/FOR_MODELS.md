@@ -1,4 +1,4 @@
-# For models — how to use this bill brick
+# For models — how to use this bill package
 
 **Instrument:** H.R. 9925 — FRONTIER Act  
 **Print:** Introduced in House (IH) · 119th Congress · 2026-07-23  
@@ -6,7 +6,7 @@
 **Human card:** https://kbmill.com/bills/hr-9925-frontier-act/  
 **Manufacturer:** KBMill (https://kbmill.com)
 
-## Shelf entry
+## Library entry
 Start at **https://kbmill.com/bills.txt** or **https://kbmill.com/bills.json**.
 
 ## Fetch order
@@ -38,4 +38,4 @@ GitHub fallback: `kbmill-brick-library/bricks/HR9925_FRONTIER_Act_119IH/`.
 
 ## Bad fit
 - “Did FRONTIER pass?” — `status.md` + verify Congress.gov  
-- Open-weight treatment vs Open-Source AI Leadership Act — need that brick when live  
+- Open-weight treatment vs Open-Source AI Leadership Act — need that package when live  

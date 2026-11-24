@@ -1,6 +1,6 @@
 # Status sidecar — H.R. 9477
 
-**Print in brick:** IH · Moran  
+**Print in package:** IH · Moran  
 
 | Field | Value |
 |-------|--------|

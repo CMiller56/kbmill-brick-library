@@ -2,10 +2,10 @@
 
 **Print:** 119th · H.R. 9917 · IH · Lieu, Moran  
 **Source:** GovInfo HTML → prep.gpo_bill_html → KBMill Small  
-**Brick id:** `HR9917_AI_Kill_Switch_Act_119IH` · slug `hr-9917-ai-kill-switch`
+**Package id:** `HR9917_AI_Kill_Switch_Act_119IH` · slug `hr-9917-ai-kill-switch`
 
 ## Purpose
-Residual-honest package of the IH print amending the Homeland Security Act to require shutdown capability for covered technology and a graduated deployment-corrections framework (DHS Secretary acting through Director; coordination with Commerce/DNI for orders).
+Honest about what was left out package of the IH print amending the Homeland Security Act to require shutdown capability for covered technology and a graduated deployment-corrections framework (DHS Secretary acting through Director; coordination with Commerce/DNI for orders).
 
 ## What it can quote
 - Short title AI Kill Switch Act  
@@ -15,7 +15,7 @@ Residual-honest package of the IH print amending the Homeland Security Act to re
 ## Must NOT
 - Not legal advice. IH ≠ enacted law.  
 - Do not invent FRONTIER IVO duties or DOE evaluation into this print.  
-- Amendatory structure — cite nested section carefully (H23 residual class).
+- Amendatory structure — cite nested section carefully (H23 what was left out class).
 
 ## Adjacent
 - FRONTIER — https://kbmill.com/bills/hr-9925-frontier-act/  

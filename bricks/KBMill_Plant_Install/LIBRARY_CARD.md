@@ -1,28 +1,28 @@
-# KBMill plant install
+# KBMill — programs that prepare the documents
 
-**Brick id:** `KBMill_Plant_Install`
+**Package id:** `KBMill_Plant_Install`
 **Disc name:** `KBMill_Plant_Install`
-**Shelf role:** Install and troubleshooting for the KBMill plant image
+**Place in this library:** Install and troubleshooting for the image of the programs that prepare the documents
 
 ## Purpose
 
-How to load the KBMill plant image, print the host fingerprint, place the license, and read a refusal. The package inside the image is `vectorforge_pro`. KBMill and that package are the same vendor.
+How to load that image, print the host fingerprint, place the license, and read a refusal. The package inside the image is `vectorforge_pro`. KBMill and that package are the same vendor.
 
 ## What is beside this zip
 
-`SPEC.md` is the spec sheet. `LICENSE.md` is the agreement. Those two files are the documents. This zip is the milled brick of the spec sheet, the agreement, and the install guide. A summary of `LICENSE.md` is not the agreement.
+`SPEC.md` is the spec sheet. `LICENSE.md` is the agreement. Those two files are the documents. This zip is the prepared package of the spec sheet, the agreement, and the install guide. A summary of `LICENSE.md` is not the agreement.
 
-## The brick
+## The package
 
-The brick file is the handoff. An unsigned brick still belongs on the shelf. A stale signature still belongs on the shelf. Milling a brick does not put it on the shelf.
+The package file is the handoff. An unsigned package still belongs in this library. A stale signature still belongs in this library. Preparing a package does not put it in this library.
 
 ## Disc
 
-This brick is named `KBMill_Plant_Install` for the next KBMill plant disc. The image file `kbmill-plant.tar` is 3378268160 bytes and fits one DVD. No disc has been burned. This file has not been written as an ISO.
+This package is named `KBMill_Plant_Install` for the next disc of the programs that prepare the documents. The image file `kbmill-plant.tar` is 3378268160 bytes and fits one DVD. No disc has been burned. This file has not been written as an ISO.
 
-## Residual honesty
+## What was left out
 
-- 13 chunks, none muted. Embeddings are present. Search smoke passed.
+- 13 chunks, none left out of search. Embeddings are present. Search smoke passed.
 - The security scan reported no blocking findings. That is not a clearance.
 - This image does not show a Dealt with list. The drop page does not link to the config page.
 

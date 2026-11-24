@@ -56,7 +56,7 @@ Every synthesis claim should point back to one or more `version_id` + sections.
 
 | instrument_type | Count | Note |
 |---|---|---|
-| `executive_order` | 0 | Add as separate class when milled |
+| `executive_order` | 0 | Add as separate class when prepared |
 | `regulation` | 0 | Agency rules — separate class |
 | `court_opinion` | 0 | Slip opinions — separate class |
 | `report` | 0 | Committee/agency reports — separate class |

@@ -1,9 +1,9 @@
-# Residual board — HR9925_FRONTIER_Act_119IH
+# What was left out — HR9925_FRONTIER_Act_119IH
 
 Status: **success**
 
 ## Counts
-- in kb: 48  |  muted / off RAG: 0  |  on RAG path: 48
+- in kb: 48  |  left out of search / off RAG: 0  |  on RAG path: 48
 - quality **1.0** · ship_cue **ready_to_ship**
 
 ## Limits / open items

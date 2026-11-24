@@ -1,6 +1,6 @@
 # Status sidecar — H.R. 5388
 
-**Print in brick:** IH · Baumgartner  
+**Print in package:** IH · Baumgartner  
 
 | Field | Value |
 |-------|--------|

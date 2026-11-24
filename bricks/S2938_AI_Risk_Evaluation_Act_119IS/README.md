@@ -2,7 +2,7 @@
 
 **Public card:** https://kbmill.com/bills/s-2938-ai-risk-evaluation/  
 **Print:** 119th Congress · Introduced in Senate · Hawley, Blumenthal  
-**Role:** Residual-honest instrument brick for frontier / local models  
+**Role:** Honest about what was left out instrument package for frontier / local models  
 
 ## For models
 

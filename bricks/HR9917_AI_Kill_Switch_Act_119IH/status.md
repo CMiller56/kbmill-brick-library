@@ -1,6 +1,6 @@
 # Status sidecar — H.R. 9917
 
-**Print in brick:** IH · Lieu, Moran  
+**Print in package:** IH · Lieu, Moran  
 
 | Field | Value |
 |-------|--------|

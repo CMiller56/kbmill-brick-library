@@ -50,7 +50,7 @@ Two ideas show up on almost every AI bill and product page.
           and answer together. It is finite. Space spent re-cleaning the
           same PDF is space you cannot spend on the facts that matter.
           And the problem is not only running out of room: stuffing a huge
-          messy pile into a big window often means the model
+          messy set of documents into a big window often means the model
           misses the fact you care about in the middle of
           the noise.
 
@@ -103,11 +103,11 @@ KBMill is built for a different pattern:
           that should not be trusted or quoted.
 
         - Often: point your own AI at that package.
-          The model answers questions instead of re-cleaning the pile.
+          The model answers questions instead of re-cleaning the set of documents.
 
       
       
-You keep the ZIP. We do not host a chatbot on your documents.
+You keep the ZIP. We do not host a chat on your documents.
         You pay only if we deliver a usable package.
 
       
@@ -148,7 +148,7 @@ Some providers discount re-reading the same long text (caching);
 
       
 We are not publishing a fake “% tokens saved” or “% electricity
-        saved” scorecard. Your savings depend on how bad the pile was and
+        saved” scorecard. Your savings depend on how bad the set of documents was and
         how often you ask. The claim is simpler: when electricity, tokens,
         and context are scarce, re-cleaning messy documents on every
         question is the wasteful path; preparing them once is the
@@ -171,9 +171,9 @@ Open the
         sample packages
         first.
         Deeper category notes:
-        this is not another chatbot/RAG product,
+        this is not another chat/RAG product,
         why document prep belongs on the cost slide.
 
 ---
 Canonical HTML: https://kbmill.com/notes/efficiency-when-watts-bind
-Public shelf: https://github.com/CMiller56/kbmill-brick-library
+Public library: https://github.com/CMiller56/kbmill-brick-library

@@ -9,7 +9,7 @@ bills.json/txt → FOR_MODELS → craft_brief → brick.md → status.md
 
 ## Answer policy
 - Ground in **this** brick.md for House IH language.  
-- For Senate language use S.4441 brick. For committee substitute, wait for RH version brick.  
+- For Senate language use S.4441 package. For committee substitute, wait for RH version package.  
 - Mechanism = **research infrastructure (NAIRR)**, not frontier developer duties.  
 
 ## Good questions

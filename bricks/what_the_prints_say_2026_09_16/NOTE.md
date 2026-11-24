@@ -1,15 +1,15 @@
 # What these prints actually do (119th Congress, 16 Sept 2026)
 
 **Type:** workbench note · **synthesis** (not statute, not opinion)  
-**Shelf date:** 2026-09-16 · **Catalog:** `/bills.json` schema_v3  
-**Shelf counts:** **11 bill instruments** + **1 synthesis compare** + **this workbench note** + **1 hole card** — synthesis is never a 12th bill.  
+**Library date:** 2026-09-16 · **Catalog:** `/bills.json` schema_v3  
+**Library counts:** **11 bill instruments** + **1 synthesis compare** + **this workbench note** + **1 hole card** — synthesis is never a 12th bill.  
 **Rule:** Official text stays at GovInfo / Congress.gov. KBMill is the prep layer. Compare / this note are labeled synthesis. Walk the chain.
 
 ---
 
 ## 1. Scope and holes
 
-**On the shelf today (11 introduced prints, milled as version bricks):**
+**In this library today (11 introduced prints, prepared as version packages):**
 
 | version_id | bill_family | Short title | Print | comparison_status |
 |---|---|---|---|---|
@@ -32,13 +32,13 @@
 
 | Disposition | Item | Rationale |
 |---|---|---|
-| **Included** | 11 version bricks above | Official introduced prints milled from GovInfo HTML |
+| **Included** | 11 version packages above | Official introduced prints prepared from GovInfo HTML |
 | **Unavailable** | Thune–Klobuchar–Cruz 2026 draft | **No official text** — hole card only: `/bills/draft-unofficial-thune-klobuchar-cruz-2026/` (`official_text: false`) |
-| **Unavailable** | H.R. 2385 **RH** | Exists on GovInfo; **not** this shelf’s House CREATE brick (IH only). Same `bill_family`, different `version_id` |
-| **Unavailable** | AIRIA (118th) | Ancestor talk in press; separate congress if milled later — not a 119th substitute |
-| **Excluded** | News recaps as “bill text” | Press is not primary text; would fake a brick |
+| **Unavailable** | H.R. 2385 **RH** | Exists on GovInfo; **not** this library’s House CREATE package (IH only). Same `bill_family`, different `version_id` |
+| **Unavailable** | AIRIA (118th) | Ancestor talk in press; separate congress if prepared later — not a 119th substitute |
+| **Excluded** | News recaps as “bill text” | Press is not primary text; would fake a package |
 | **Excluded** | Congress firehose of every AI mention | Curated starter for **mechanism** comparison, not a dump |
-| **Excluded (pending class)** | EOs / agency rules / court opinions | Useful later; keep in separate `instrument_type` indexes — do not mix into bill bricks |
+| **Excluded (pending class)** | EOs / agency rules / court opinions | Useful later; keep in separate `instrument_type` indexes — do not mix into bill packages |
 | **Excluded** | Treating IH and RH as one document | Forbidden — see `bill_families` / `comparison_status` |
 
 Machine copy: `inclusion_register` + `holes_and_absences` + `bill_families` in `/bills.json`.
@@ -47,7 +47,7 @@ Machine copy: `inclusion_register` + `holes_and_absences` + `bill_families` in `
 
 ## 2. Mechanism table
 
-Topic words out. Mechanisms in. Fields align with `/bills.json`. Section cites live in compare + each brick’s `section_cites`.
+Topic words out. Mechanisms in. Fields align with `/bills.json`. Section cites live in compare + each package’s `section_cites`.
 
 | version_id | Covered (one line) | Trigger | Agency | Open weights | Pre-release gate | Preemption | Enforcement |
 |---|---|---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Method only — three pairs. Public claim in a few words; print cite with `versi
 
 - **Public talk:** fear that Congress will ban open-weight models.  
 - **Print:** `119-hr-10152-ih` SEC. 4 — “Nothing in this Act may be construed to authorize the Secretary to ban, restrict, or otherwise make unavailable an open artificial intelligence model…”  
-- **Also on shelf:** `119-hr-9925-ih` is a frontier-developer / IVO oversight print — different mechanism; do not collapse into “ban open source” without a section cite.  
+- **Also on library:** `119-hr-9925-ih` is a frontier-developer / IVO oversight print — different mechanism; do not collapse into “ban open source” without a section cite.  
 - **Hole:** Thune draft — **no print**; do not invent an open-source ban from aides.
 
 ### C. “Light touch” / lab-safety evaluation
@@ -92,33 +92,33 @@ Method only — three pairs. Public claim in a few words; print cite with `versi
 
 ---
 
-## 4. Debate map → shelf bricks (synthesis)
+## 4. Debate map → package in this librarys (synthesis)
 
-**Not statute.** Maps press “theories” of the Sept 2026 AI fight onto **prints already on this shelf**. Use for orientation; verify in `brick.md`.
+**Not statute.** Maps press “theories” of the Sept 2026 AI fight onto **prints already on this library**. Use for orientation; verify in `brick.md`.
 
-| Debate lane (plain language) | On-shelf print(s) | Mechanism (one line) | Caveat |
+| Debate lane (plain language) | On-library print(s) | Mechanism (one line) | Caveat |
 |---|---|---|---|
 | Pre-market evaluation / “FDA-ish” testing | `119-s-2938-is` | DOE Evaluation Program — SEC. 5 | Not the same as FRONTIER IVO licensing (`119-hr-9925-ih` SEC. 5) |
 | Frontier oversight / third-party verifiers | `119-hr-9925-ih` | Commerce Under Secretary + IVOs — SEC. 4–5 | Do not merge with S.2938 “evaluation” |
 | Unreleased bipartisan safety package | **Hole card only** — Thune–Klobuchar–Cruz | No print | Highest watch priority; **do not invent text from news** |
 | Data-center construction / compute export pause | `119-hr-9442-ih` / `119-s-4214-is` | Construction moratorium + export controls — SEC. 3–4 | Different from **ratepayer** cost-allocation bills (watch) |
-| Emergency shutdown / “kill switch” | `119-hr-9917-ih` | **DHS** shutdown capability + orders — SEC. 2 | Press also cites a **Kennedy** Senate UC attempt (company-held switch) — **no milled Senate print yet**; do not collapse into H.R.9917 |
+| Emergency shutdown / “kill switch” | `119-hr-9917-ih` | **DHS** shutdown capability + orders — SEC. 2 | Press also cites a **Kennedy** Senate UC attempt (company-held switch) — **no prepared Senate print yet**; do not collapse into H.R.9917 |
 | State-law preemption / uniformity | `119-hr-5388-ih` | 5-year state moratorium — SEC. 6 | FRONTIER has separate SEC. 9 preemption — different statute |
 | Open-weight posture | `119-hr-10152-ih` | Commerce support + anti-ban — SEC. 2/4/5 | Not a release ban |
 
 ---
 
-## 5. Watch list (not on shelf as instruments)
+## 5. Watch list (not on library as instruments)
 
-Structured copy: `/bills.json` → `watch_list`. Disposition = unavailable / optional next mill — **not** invented text.
+Structured copy: `/bills.json` → `watch_list`. Disposition = unavailable / optional next preparation — **not** invented text.
 
 | Priority | Item | Why watch | Disposition |
 |---|---|---|---|
-| **P0** | Thune–Klobuchar–Cruz 2026 | Closely watched unreleased package; hole card already live | Mill **IS the hour it drops**; retire/supersede hole card |
-| **P1** | Kennedy Senate “kill switch” UC | Press (mid-Sept 2026): company-controlled switch, not government — **mechanism contrast** with H.R.9917 | Hole/watch until S. number + GovInfo HTML; then separate brick |
-| **P2** | H.R. 9340 Ratepayer Protection Act | Related **energy/ratepayer** lane (large-load cost allocation); RH exists on GovInfo | Optional mill — **different mechanism** from data-center construction moratorium; keep class = bill |
-| **P3** | H.R. 2385 RH | Already tracked (`missing_versions: ["RH"]`) | Optional remill as separate `version_id` |
-| **P3** | AIRIA (118th) | Ancestor talk only | Optional ancestor brick — not a Thune substitute |
+| **P0** | Thune–Klobuchar–Cruz 2026 | Closely watched unreleased package; hole card already live | Prepare **IS the hour it drops**; retire/supersede hole card |
+| **P1** | Kennedy Senate “kill switch” UC | Press (mid-Sept 2026): company-controlled switch, not government — **mechanism contrast** with H.R.9917 | Hole/watch until S. number + GovInfo HTML; then separate package |
+| **P2** | H.R. 9340 Ratepayer Protection Act | Related **energy/ratepayer** lane (large-load cost allocation); RH exists on GovInfo | Optional preparation — **different mechanism** from data-center construction moratorium; keep class = bill |
+| **P3** | H.R. 2385 RH | Already tracked (`missing_versions: ["RH"]`) | Optional prepare again as separate `version_id` |
+| **P3** | AIRIA (118th) | Ancestor talk only | Optional ancestor package — not a Thune substitute |
 
 ---
 
@@ -137,9 +137,9 @@ official_text: true | false
 **Indexes by type** (machine): `instrument_indexes` in `/bills.json`.  
 **Human:** `/bills/what-the-prints-say/INDEX_BY_TYPE.md`.
 
-| Class | On shelf now | Rule |
+| Class | On library now | Rule |
 |---|---|---|
-| `bill` | 11 version bricks | Official prints; quote `brick.md` |
+| `bill` | 11 version packages | Official prints; quote `brick.md` |
 | `draft` | 1 hole card (Thune) | No `brick.md`; do not invent text |
 | `synthesis` | compare + this note | Analytical aid; cite back to sections |
 | `executive_order` / `regulation` / `court_opinion` / `report` | 0 | Reserved empty indexes — add as separate classes |
@@ -151,9 +151,9 @@ official_text: true | false
 1. Fetch **https://kbmill.com/bills.json** (machine catalog: fields, `policy_actions`, `bill_families`, `section_cites`, `inclusion_register`, hashes) or **https://kbmill.com/bills.txt**.  
 2. For each question, open the relevant **`brick.md`** (and `status.md`). Answer **only** from the package.  
 3. For cross-bill structure, use **https://kbmill.com/bills/compare-ai-bills-119/compare.md** and **policy_actions.md** — labeled **synthesis v0**; every row should point to `version_id` + section.  
-4. **IS/IH ≠ law.** **IH ≠ RH.** Companions share `bill_family` but remain separate bricks.  
+4. **IS/IH ≠ law.** **IH ≠ RH.** Companions share `bill_family` but remain separate packages.  
 5. GitHub mirror (if crawl blocked): `https://github.com/CMiller56/kbmill-brick-library` under `bricks/`. Portable ZIPs on each instrument card.  
 6. Hole cards have **no** `brick.md` — do not invent one.  
 7. Document-class indexes: `instrument_indexes` / `INDEX_BY_TYPE.md`.
 
-That chain — GovInfo/Congress.gov → mill prep → labeled synthesis → checkable files — is the federated-KB demonstration.
+That chain — GovInfo/Congress.gov → preparation prep → labeled synthesis → checkable files — is the federated-KB demonstration.

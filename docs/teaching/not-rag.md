@@ -1,15 +1,15 @@
-# RAG retrieves. Something has to make the corpus worth retrieving.
+# RAG retrieves. Something has to make the documents worth retrieving.
 
-# RAG retrieves. Something has to make the corpus worth retrieving.
+# RAG retrieves. Something has to make the documents worth retrieving.
 
       
 Note · KBMill · category · the missing layer
 
       
-Your local model is fine. The corpus is not. Teams often blame
+Your local model is fine. The documents are not. Teams often blame
         “RAG” or buy another retriever. Retrieval usually did its job:
         it searched what you gave it. The skipped job is
-        knowledge-base manufacture — making a corpus
+        knowledge-base preparation — making a set of documents
         worth retrieving from, and being honest about its limits. We
         are upstream of RAG, not opposed to it.
 
@@ -36,13 +36,13 @@ The market conflates three different jobs into one word.
 RAG in the strict sense — “Find the relevant passage at query
         time and put it in context.” Tools people know: vector search,
         hybrid RAG, rerankers. Yield: a passage in the prompt. Sound
-        after the corpus is fit to search.
+        after the documents is fit to search.
 
       
-### 3 · Manufacture — almost none
+### 3 · Preparation — almost none
 
       
-“Make a durable corpus worth retrieving from — mute what must
+“Make a durable documents worth retrieving from — mute what must
         not be quoted, list the holes, leave a package you can keep.”
 
       
@@ -54,18 +54,18 @@ Tools people know for this box:
       
 You already own the first two boxes. We are pointing at the
         third. Brand words for that box on our door:
-        mill, brick, plant. Learn the
+        preparation, package, preparation. Learn the
         category in plain language first; the brand is flavor on top.
 
       
-A skeptic will say manufacture is “just good ingestion” that
+A skeptic will say preparation is “just good ingestion” that
         RAG guides already cover. Cleaning and chunking are real — and
         not enough. The wedge is the
         owned leave-behind: a portable ZIP with junk
-        muted and listed on the LIBRARY_CARD and in chunk flags
-        (that listed mute story is the residual board), not a hosted
+        listed, not hidden on the LIBRARY_CARD and in chunk flags
+        (that listed mute story is the list of what was left out), not a hosted
         index you rent and hope. Prep folded into a pipeline is still
-        a service. A brick is an artifact you keep.
+        a service. A package is an artifact you keep.
 
       
 ## What “dump RAG” gets wrong
@@ -82,15 +82,15 @@ People stretch “RAG” to mean the whole pipeline: ingest,
 
       
 So we do not teach “not RAG.” We teach
-        not dump-RAG: do not skip manufacture.
+        not dump-RAG: do not skip preparation.
         Companion page:
-        Keep your RAG. Point it at a brick.
+        Keep your RAG. Point it at a package.
 
       
 ## Why an artifact, not another index
 
       
-Manufacture yields a knowledge brick you
+Preparation yields a package you
         own — not another vector DB you subscribe to. You can
         hand the ZIP to any model you already run, read its documented
         limits, mute one locus without boiling a company index, and
@@ -101,29 +101,29 @@ Manufacture yields a knowledge brick you
 ## Argue with the package
 
       
-Same mill:
-        Public brick shelf
+Same preparation:
+        Public packages
         ·
         HF retrieval eval.
         Open a ZIP. Re-run the cosine hits. If you disagree, argue with
-        the package — not with our adjectives. We are not the only plant
-        that could mill; we claim the method is sound and competitive.
+        the package — not with our adjectives. We are not the only preparation
+        that could preparation; we claim the method is sound and competitive.
 
       
 ## Simple at the door
 
       
-Complexity stays in the automated plant. You
+Complexity stays in the automated preparation. You
         drop files in the bin
         on the
-        mill.
+        preparation.
         No priesthood.
         Small / Medium / Hard
-        are manufacture difficulty.
-        Why bricks, not one melt: so you can
+        are preparation difficulty.
+        Why packages, not one melt: so you can
         compose and swap them
         — human-sized blast radius, not one unbounded soup.
 
 ---
 Canonical HTML: https://kbmill.com/notes/not-rag
-Public shelf: https://github.com/CMiller56/kbmill-brick-library
+Public library: https://github.com/CMiller56/kbmill-brick-library

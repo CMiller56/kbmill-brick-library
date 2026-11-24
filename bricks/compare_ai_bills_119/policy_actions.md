@@ -6,7 +6,7 @@
 
 ## Why this layer exists (GPT-6.6)
 
-Two bills may say “AI safety” and do different things. Conversely, different wording may encode the **same** mechanism. This file maps each published brick to normalized actions.
+Two bills may say “AI safety” and do different things. Conversely, different wording may encode the **same** mechanism. This file maps each published package to normalized actions.
 
 | Normalized action | Meaning |
 |---|---|
@@ -14,7 +14,7 @@ Two bills may say “AI safety” and do different things. Conversely, different
 | `authorizes_research` | Creates/expands research access or infrastructure |
 | `mandates_reporting` | Requires reports to government or public |
 | `creates_federal_office_or_program` | New office, under secretary, or named program |
-| `directs_procurement_rules` | Federal buying / acquisition rules (none tagged yet on shelf) |
+| `directs_procurement_rules` | Federal buying / acquisition rules (none tagged yet on library) |
 | `establishes_liability` | Civil/criminal penalties or private duties with teeth |
 | `limits_state_regulation` | Preemption / uniformity limits on states |
 | `regulates_open_weight_release` | Rules specifically gating weight release (none tagged yet — H.R.10152 is support, not a release ban) |
@@ -27,9 +27,9 @@ Two bills may say “AI safety” and do different things. Conversely, different
 | `imposes_infrastructure_moratorium` | Pause construction/upgrade of AI data centers / related infrastructure |
 | `imposes_export_controls` | Restrict export/reexport of computing infrastructure hardware |
 
-## Brick → actions (published shelf)
+## Package → actions (published library)
 
-| Brick | policy_actions |
+| Package | policy_actions |
 |---|---|
 | S. 2938 Risk Evaluation | `requires_evaluation`, `creates_federal_office_or_program`, `creates_standards_or_voluntary_guidance`, `mandates_reporting` |
 | S. 5061 Secure A.I. Development | `creates_incident_taxonomy_or_registry`, `mandates_reporting` |
@@ -44,7 +44,7 @@ Two bills may say “AI safety” and do different things. Conversely, different
 
 ## Same theme, different action
 
-| Theme word | Examples on this shelf |
+| Theme word | Examples on this library |
 |---|---|
 | Evaluation | S.2938 = DOE **program**. FRONTIER = developer duties + **IVO** verification. |
 | Open | H.R.10152 = **support adoption** of qualified open models (+ anti-ban construction). Not the same as regulating release under FRONTIER. |
@@ -53,6 +53,6 @@ Two bills may say “AI safety” and do different things. Conversely, different
 | Moratorium (word collision) | Data-center bills pause **buildings/hardware exports**. Uniformity pauses **state AI regulation**. Same word, different targets. |
 | Research | S.4441 = NAIRR **access**. S.2938 = evidence for future oversight. |
 
-## Consistency checklist (every brick)
+## Consistency checklist (every package)
 
-Expose the same fields in `/bills.json` (null or `na_fields` when N/A). Primary text stays in `brick.md`. Remill this file when new instruments land.
+Expose the same fields in `/bills.json` (null or `na_fields` when N/A). Primary text stays in `brick.md`. Prepare again this file when new instruments land.

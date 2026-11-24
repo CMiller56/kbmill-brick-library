@@ -1,6 +1,6 @@
 # Status sidecar — H.R. 9442
 
-**Print in brick:** IH · Ocasio-Cortez et al.  
+**Print in package:** IH · Ocasio-Cortez et al.  
 
 | Field | Value |
 |-------|--------|

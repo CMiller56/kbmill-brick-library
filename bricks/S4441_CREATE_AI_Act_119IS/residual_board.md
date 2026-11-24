@@ -1,4 +1,4 @@
-# Residual board — S4441_CREATE_AI_Act_119IS
+# What was left out — S4441_CREATE_AI_Act_119IS
 
 Status: **success**
 

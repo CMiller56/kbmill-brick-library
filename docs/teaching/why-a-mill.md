@@ -1,6 +1,6 @@
-# Why a knowledge mill — and why take it seriously?
+# Why a knowledge preparation — and why take it seriously?
 
-# Why a knowledge mill — and why take it seriously?
+# Why a knowledge preparation — and why take it seriously?
 
       
 Note · KBMill · paradigm · journey
@@ -10,14 +10,14 @@ Most on-prem AI plans still look like a
         three-legged stool:
         host, model, and “we’ll wire RAG.” That picture is incomplete.
         Something has to make your documents fit to quote. That work
-        is corpus manufacture — the fourth leg — and
+        is preparing your documents — the fourth leg — and
         it is still easy to skip on the slide and painful to discover
         in week two.
 
       
 KBMill exists because that structural gap is real. This Note
         is not a product brochure and not a request for sympathy. It
-        is why someone spent years on a manufacturing door instead of
+        is why someone spent years on preparation instead of
         another retrieval layer — and why a leader deciding under
         incomplete information might feel the shift is worth taking
         seriously.
@@ -35,14 +35,14 @@ Late 2023 and early 2024, the pressure was hard documents —
 
         - A raw folder treated as if it were already a knowledge base
 
-        - A model that looked fine choked by a polluted corpus
+        - A model that looked fine choked by a polluted documents
 
       
       
-That was not a missing button on a chatbot. It was a
+That was not a missing button on a chat. It was a
         structural miss in how the stack was being sold and stood up.
-        First code for what became this plant came from that
-        recognition — from the gap on the desk, not from a marketing
+        First code for what became this preparation came from that
+        recognition — from the gap on the screen where a person looks, not from a marketing
         brief that needed an AI feature.
 
       
@@ -52,7 +52,7 @@ That was not a missing button on a chatbot. It was a
 Here is the surprising part. Through all the iteration since —
         roughly two and a half years of grinding on the failure modes —
         the structural gap has not closed. Host, model, and retrieval
-        still dominate the story. Manufacture is still under-named.
+        still dominate the story. Preparation is still under-named.
         Week-two junk, polluted indexes, and cost slides quiet on
         documents are still all around us.
 
@@ -67,8 +67,8 @@ People are only just beginning to recognize it. That is not
 
       
 We are not claiming a private genius. We stumbled onto the
-        signals in a way that made the problems clearer: hard corpus,
-        time on the desk, and enough isolation from the demo loop that
+        signals in a way that made the problems clearer: a hard read,
+        time on the screen where a person looks, and enough isolation from the demo loop that
         week-two failure could not be papered over with a smooth
         walkthrough.
 
@@ -80,7 +80,7 @@ If someone else had been looking that way — isolation, hard
         next was stay with what we saw and build a door.
 
       
-## Why a mill, not another RAG product
+## Why prepare the documents, not another RAG product
 
       
 Three jobs get conflated. Keeping them separate is the whole
@@ -94,8 +94,8 @@ Three jobs get conflated. Keeping them separate is the whole
         - Extraction gets words out of files. It is
           not yet a leave-behind with listed limits.
 
-        - Manufacture is the middle job: bounded
-          packages, known junk muted and listed, something you
+        - Preparation is the middle job: bounded
+          packages, known junk listed, not hidden, something you
           keep and point your existing stack at.
 
       
@@ -116,12 +116,12 @@ Years of craft are not a reason to feel sorry for anyone. They
         hype does not buy:
 
       
-        - Residual honesty — junk listed, not hidden
+        - What was left out — junk listed, not hidden
 
         - Pay only if we produce a usable package
 
         - A
-          public proof shelf
+          public samples you can open
           you can open and a
           retrieval eval
           you can re-run
@@ -129,10 +129,10 @@ Years of craft are not a reason to feel sorry for anyone. They
       
       
 This was not a hope-and-pray MVP slapped together to catch a
-        wave. It is a manufacturing plant for knowledge bases, built
+        wave. It is a preparation for knowledge bases, built
         because waiting for the gospel to correct itself was not a
-        plan. Solo work, with Grok in the loop on the plant — still
-        human judgment on the desk, still years on the failure modes.
+        plan. Solo work, with Grok in the loop on the programs that prepare the documents — still
+        human judgment on the screen where a person looks, still years on the failure modes.
 
       
 ## Leaders still make the call
@@ -160,26 +160,26 @@ We do not replace that call. We equip it.
       
 If the incomplete stool is what you have been feeling, start
         at the
-        mill
+        preparation
         or the
         questions we answer.
-        Ask for manufacture on the ROM. Open a brick on the shelf and
+        Ask for preparation on the ROM. Open a package in this library and
         see.
 
       
 The
         pilot
         is intentional and bounded: drop your files, keep the package
-        if we produce — no honest brick, no charge.
+        if we produce — no honest package, no charge.
 
       
 Related:
-        company corpus one brick at a time
+        company documents one package at a time
         ·
-        time to a corpus you can defend
+        time to a set of documents you can defend
         ·
         why data work makes or breaks the local LLM.
 
 ---
 Canonical HTML: https://kbmill.com/notes/why-a-mill
-Public shelf: https://github.com/CMiller56/kbmill-brick-library
+Public library: https://github.com/CMiller56/kbmill-brick-library

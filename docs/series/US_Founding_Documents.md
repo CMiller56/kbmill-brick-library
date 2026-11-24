@@ -1,13 +1,13 @@
 # US Founding Documents
 
-**First federated shelf** for KBMill public library dogfood.
+**First linked set** for KBMill public library dogfood.
 
-Primary-source bricks (public domain texts), not modern commentary.  
-**Not legal advice.** Historical instruments for study, retrieval, and multi-brick open-set.
+Primary-source packages (public domain texts), not modern commentary.  
+**Not legal advice.** Historical instruments for study, retrieval, and more than one package open-set.
 
-## Series bricks
+## Series packages
 
-| Brick id | Content |
+| Package id | Content |
 |----------|---------|
 | `Declaration_of_Independence` | Declaration of Independence (1776) |
 | `US_Constitution` | Constitution (1787) + Amendments I–XXVII |

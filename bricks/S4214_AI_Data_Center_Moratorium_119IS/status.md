@@ -1,6 +1,6 @@
 # Status sidecar — S. 4214
 
-**Print in brick:** IS · Sanders et al.  
+**Print in package:** IS · Sanders et al.  
 
 | Field | Value |
 |-------|--------|

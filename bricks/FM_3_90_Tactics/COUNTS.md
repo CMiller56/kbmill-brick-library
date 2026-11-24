@@ -1,4 +1,4 @@
-Brick: FM_3_90_Tactics
+Package: FM_3_90_Tactics
 Stamp: us-government
 
 Chunks: 1142

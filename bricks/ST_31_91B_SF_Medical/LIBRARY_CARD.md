@@ -1,8 +1,8 @@
 # ST 31-91B Special Forces Medical Handbook
 
-**Brick id (folder):** `ST_31_91B_SF_Medical`  
+**Package id (folder):** `ST_31_91B_SF_Medical`  
 **Chunks:** 618  
-**Muted / exclude_from_rag:** 63  
+**Left out of search / exclude_from_rag:** 63  
 **Package:** `ST_31_91B_SF_Medical_portable.zip` (29675 KB)  
 **Search smoke:** PASS  
 **Public gallery:** **yes** (US Government work)  
@@ -10,11 +10,11 @@
 
 ## Purpose
 
-US Army **Special Forces medical handbook** (ST **31-91B**) — historical field medical reference packaged for residual-honest retrieval and multimodal (text + extracted figures) offline use.
+US Army **Special Forces medical handbook** (ST **31-91B**) — historical field medical reference packaged for retrieval that lists what was left out and multimodal (text + extracted figures) offline use.
 
 **Not medical advice.** **Not** current clinical protocol. **Not** official Army redistribution or endorsement. For study, history, and factory dogfood of medical field-manual extract.
 
-## Related bricks
+## Related packages
 
 - [`FM_3_90_Tactics`](../FM_3_90_Tactics/)
 - [`Ranger_Handbook_SH_21_76`](../Ranger_Handbook_SH_21_76/)
@@ -22,7 +22,7 @@ US Army **Special Forces medical handbook** (ST **31-91B**) — historical field
 
 ## Audience
 
-Students of military medical history, austere-care literature, and integrators testing **medical + figure-heavy** manuals as knowledge bricks.
+Students of military medical history, austere-care literature, and integrators testing **medical + figure-heavy** manuals as packages.
 
 ## Sources
 
@@ -32,12 +32,12 @@ Students of military medical history, austere-care literature, and integrators t
 
 ## License / rights
 
-**US Government work.** Works of the US federal government are generally not subject to copyright in the United States (17 U.S.C. § 105). This brick is a **derived retrieval package** — **not** an official DoD/Army product.
+**US Government work.** Works of the US federal government are generally not subject to copyright in the United States (17 U.S.C. § 105). This package is a **derived retrieval package** — **not** an official DoD/Army product.
 
 - Do not use for clinical decisions; verify against current authoritative medical sources.  
 - Confirm local rules if redistributing outside the US.
 
-## Known limits / residual honesty
+## Known limits / what was left out
 
 - Recut 2026-08-19: outline 87/104 (chunk_headings); tables=35 (camelot=0, md=35); SECURITY_REPORT.md in ZIP
 
@@ -46,10 +46,10 @@ Students of military medical history, austere-care literature, and integrators t
 - Scan-era PDF: pages are full-page images; **promoted OCR is kept on RAG** after magazine (shell mute must not re-mute promoted bodies).
 
 
-- May be **scan-era** PDF: OCR promote quality-gated (F1); hollow figure shells muted.  
+- May be **scan-era** PDF: OCR promote quality-gated (F1); hollow figure shells left out of search.  
 - Built with **`figure-magazine --profile gov_fm`**.  
 - Layout, tables, and illustrations may lose fidelity in plain text.  
-- Soft ship gates may remain; high-priority residual cleared when possible.  
+- Soft ship gates may remain; what was left out cleared when possible.  
 - Sidecars: `finish_report.json`, `figure_magazine.json`, `figure_index.json`, `job_b_recheck.json`, `_full_build.log`.
 
 ## How to use
@@ -61,6 +61,6 @@ Students of military medical history, austere-care literature, and integrators t
 
 ## Feedback
 
-Open an issue on [kbmill-brick-library](https://github.com/CMiller56/kbmill-brick-library) with brick name + failing query.
+Open an issue on [kbmill-brick-library](https://github.com/CMiller56/kbmill-brick-library) with package name + failing query.
 
-Built: 2026-07-30 08:02:39 · 100-brick B2 · figure-magazine profile=gov_fm · ST 31-91B  
+Built: 2026-07-30 08:02:39 · 100-package B2 · figure-magazine profile=gov_fm · ST 31-91B  

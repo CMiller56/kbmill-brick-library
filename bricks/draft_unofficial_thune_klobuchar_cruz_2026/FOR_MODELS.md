@@ -1,6 +1,6 @@
 # For models — Thune–Klobuchar–Cruz 2026 (HOLE CARD)
 
-**This is not an instrument brick.**
+**This is not an instrument package.**
 
 - **No** `brick.md` primary text  
 - **No** bill number / GovInfo print  
@@ -16,8 +16,8 @@ Read: https://kbmill.com/bills/draft-unofficial-thune-klobuchar-cruz-2026/HOLE_C
 
 - Reconstruct a fake statute from POLITICO/Reuters/Axios  
 - Quote AIRIA (118th) as if it were the 2026 draft  
-- Put secondhand claims into a residual-honest “instrument” package  
+- Put secondhand claims into a package that lists what was left out, and treat that package as the instrument  
 
 ## When an IS print appears
 
-Mill that print as a normal version brick; point models here only for historical “was unpublished” context.
+Prepare that print as a normal version package; point models here only for historical “was unpublished” context.

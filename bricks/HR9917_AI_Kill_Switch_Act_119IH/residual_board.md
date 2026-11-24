@@ -1,4 +1,4 @@
-# Residual board — HR9917_AI_Kill_Switch_Act_119IH
+# What was left out — HR9917_AI_Kill_Switch_Act_119IH
 
 Status: **success** · quality **1.0** (text-layer coverage of this IH print) · ship_cue **ready_to_ship**
 

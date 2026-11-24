@@ -1,11 +1,11 @@
 ---
-name: Brick feedback
-about: Report retrieval quality, load issues, or praise for a library brick
-title: "[Brick] "
+name: Package feedback
+about: Report retrieval quality, load issues, or praise for a library package
+title: "[Package] "
 labels: brick-feedback
 ---
 
-## Brick
+## Package
 
 - **Name** (folder): e.g. `ArduPilot_Plane`
 - **Package version / date** (if known):
@@ -31,4 +31,4 @@ paste hits here
 
 ## Tone check
 
-Honest criticism is welcome. If the brick *worked*, say what you used it for — that helps prioritization too.
+Honest criticism is welcome. If the package *worked*, say what you used it for — that helps prioritization too.

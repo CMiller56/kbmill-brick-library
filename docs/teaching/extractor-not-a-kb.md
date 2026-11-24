@@ -32,15 +32,15 @@ Extraction optimizes words out. That is a
 
           
           
-Words out. Ticket closed. Nothing muted.
+Words out. Ticket closed. Nothing left out of search.
 
         
         
-          Manufacture continues
+          Preparation continues
           
-            - Extract (on the line) → plant craft
+            - Extract (on the line) → preparation craft
 
-            - → portable knowledge brick ZIP
+            - → portable package ZIP
 
           
           
@@ -68,14 +68,14 @@ Extraction also fails the handoff test. A folder of markdown
         else can audit without re-living the parse.
 
       
-So teams confuse a successful parse with a finished corpus.
+So teams confuse a successful parse with a finished documents.
         They point
         RAG
         at the markdown dump. Retrieval searches the mess faithfully.
         The model completes fluently. Leadership thinks data work is
         done because “we extracted” — the
         markdown illusion. That is how
-        corpus fitness
+        whether the documents are fit to cite
         stays off the cost slide.
 
       
@@ -92,7 +92,7 @@ Better settings. Another vendor. Bounding boxes. Still words
 ### Bigger context / “only use the markdown”
 
       
-More markdown does not invent a residual board. A bigger window
+More markdown does not invent a list of what was left out. A bigger window
         does not say what is fit to cite.
 
       
@@ -109,39 +109,39 @@ Sound for getting text out of PDFs and decks. Keep them when
 ### RAG
 
       
-Sound for searching an honest corpus. Keep it for the package.
+Sound for searching an honest documents. Keep it for the package.
 
       
-### Manufacture
+### Preparation
 
       
 Sound when you need a leave-behind: structured where possible,
-        junk muted off the answer path and listed,
+        junk left out of search and listed,
         brief, portable ZIP. Different objective — not a slight on
         parsers.
 
       
-## How we mill it
+## How we prepare it
 
       
-We manufacture a knowledge brick you keep.
+We prepare a package you keep.
         Extraction may happen on the line; it is not the product. The
         product is an owned leave-behind — not a
-        .md folder. Public shelf ZIPs carry
+        .md folder. Public library ZIPs carry
         SECURITY_REPORT.md, craft_brief.md,
-        and muted junk listed on the LIBRARY_CARD (and in chunk mute
-        flags). That listed mute story is the residual board —
-        card + flags, not a separate board file. Desk tooling like
-        coverage reports stays in the plant; it is not the customer
+        and left out of search junk listed on the LIBRARY_CARD (and in chunk mute
+        flags). That listed mute story is the list of what was left out —
+        card + flags, not a separate board file. Where a person looks tooling like
+        coverage reports stays in the programs that prepare the documents; it is not the customer
         leave-behind. You
         drop files in the bin. You
         pay only if we produce. No priesthood.
 
       
-Argue with the package if “markdown was enough.” Same shelf,
+Argue with the package if “markdown was enough.” Same library,
         three shapes — clean ops wiki (Plane), dense tables (Params),
         scan-hard OCR (Skylab):
-        Public brick shelf
+        Public packages
         ·
         HF eval
         (re-run cosine).
@@ -151,10 +151,10 @@ Argue with the package if “markdown was enough.” Same shelf,
 
       
 Small / Medium / Hard
-        track manufacture difficulty, not page count — and not the
-        extractor’s per-page sticker. Drop the pile on the
-        mill.
+        track preparation difficulty, not page count — and not the
+        extractor’s per-page sticker. Drop the set of documents on the
+        preparation.
 
 ---
 Canonical HTML: https://kbmill.com/notes/extractor-not-a-kb
-Public shelf: https://github.com/CMiller56/kbmill-brick-library
+Public library: https://github.com/CMiller56/kbmill-brick-library

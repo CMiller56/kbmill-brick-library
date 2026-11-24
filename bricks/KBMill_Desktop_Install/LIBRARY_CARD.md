@@ -1,8 +1,8 @@
 # KBMill Desktop install
 
-**Brick id:** `KBMill_Desktop_Install`
+**Package id:** `KBMill_Desktop_Install`
 **Disc name:** `KBMill_Desktop_Install`
-**Shelf role:** Install and troubleshooting for the KBMill Desktop image
+**Place in this library:** Install and troubleshooting for the KBMill Desktop image
 
 ## Purpose
 
@@ -10,19 +10,19 @@ How to load the KBMill Desktop image, print the host fingerprint, place the lice
 
 ## What is beside this zip
 
-`SPEC.md` is the spec sheet. `LICENSE.md` is the agreement. Those two files are the documents. This zip is the milled brick of the spec sheet, the agreement, and the install guide. A summary of `LICENSE.md` is not the agreement.
+`SPEC.md` is the spec sheet. `LICENSE.md` is the agreement. Those two files are the documents. This zip is the prepared package of the spec sheet, the agreement, and the install guide. A summary of `LICENSE.md` is not the agreement.
 
-## The brick
+## The package
 
-The brick file is the handoff. An unsigned brick still belongs on the shelf. A stale signature still belongs on the shelf. Signing does not put a brick on the shelf.
+The package file is the handoff. An unsigned package still belongs in this library. A stale signature still belongs in this library. Signing does not put a package in this library.
 
 ## Disc
 
-This brick is named `KBMill_Desktop_Install` for the next KBMill Desktop disc. The image file `kbmill-desk.tar` is 114298880 bytes and fits one DVD. No disc has been burned.
+This package is named `KBMill_Desktop_Install` for the next KBMill Desktop disc. The image file `kbmill-desk.tar` is 114298880 bytes and fits one DVD. No disc has been burned.
 
-## Residual honesty
+## What was left out
 
-- 13 chunks, none muted. Embeddings are present. Search smoke passed.
+- 13 chunks, none left out of search. Embeddings are present. Search smoke passed.
 - The security scan reported no blocking findings. That is not a clearance.
 - The screen control that opens a zip by path is not on the window yet. The image answers its own calls. Do not describe a button that is not on the screen.
 
