@@ -1,11 +1,11 @@
-> **HF snapshot:** copied from [vf-brick-library/BRICK_SPEC.md](https://github.com/CMiller56/kbmill-brick-library/blob/main/BRICK_SPEC.md) on 2026-08-11. Canonical source remains the GitHub package library; this file is for self-contained hub consumers.
+> **HF snapshot:** copied from [kbmill-brick-library/BRICK_SPEC.md](https://github.com/CMiller56/kbmill-brick-library/blob/main/BRICK_SPEC.md) on 2026-08-11. Canonical source remains the GitHub package library; this file is for self-contained hub consumers.
 
 # Package specification (public contract)
 
 **Version:** 1.0  
 **Date:** 2026-07-30  
 **Status:** Public contract for portable packages in this library and compatible loaders  
-**Audience:** Integrators, local/air-gap operators, tool authors — not a Pro where a person looks manual  
+**Audience:** Integrators, local/air-gap operators, tool authors — not the operator manual  
 
 **Companions:** [GETTING_STARTED.md](./GETTING_STARTED.md) · [PORTABILITY.md](./PORTABILITY.md) · per package `LIBRARY_CARD.md`
 
@@ -126,7 +126,7 @@ Chunk count is **design language**, not a hard API max — and **not** a rule ag
 |------|----------------|------|
 | **Small / paper-scale** | ~50–200 | Often readable end-to-end; thin modules |
 | **Design sweet spot** | **~500–2,000** | Default engagement / SOW unit |
-| **Stress / acceptable** | ~2,000–4,000 | Hard-documents dogfood still **one** package when one locus |
+| **Stress / acceptable** | ~2,000–4,000 | A hard set of documents, still **one** package when one locus |
 | **Split** | >~4,000, multi-domain mess, **or earlier when §7a is safe** | Multiple packages; compose — do not mega-merge |
 
 Examples in this gallery: Plane ops **~335**; Plane params **~1.8k** (large on purpose); field manuals hundreds of chunks with more figure passages left out of search.
@@ -185,7 +185,7 @@ What “finished enough for a portable ZIP” means for this library:
 | Card + one line on what was left out | Human trust |
 | Search smoke when claimed PASS | Published demo evidence where linked |
 
-Pro where a person looks tools (timeline, job B, figure magazine) are **how packages are made**. They are **not** required to *consume* a package.
+The programs that prepare the documents (timeline, job B, figure magazine) are **how packages are made**. They are **not** required to *consume* a package.
 
 ---
 
@@ -245,4 +245,4 @@ Optional: preparation runtime Connect (`load_kb` / `search_kb`) if you already h
 
 ---
 
-*Public distill of Pro package doctrine (size, handoff cleanliness, more than one package composition). Implementation details of the Pro where a person looks are out of scope for this document.*
+*Public distill of the package rules (size, handoff cleanliness, more than one package). Implementation details of the preparation programs are out of scope for this document.*

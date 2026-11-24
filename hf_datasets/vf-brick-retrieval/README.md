@@ -31,19 +31,19 @@ size_categories:
 configs:
 - config_name: ardupilot_plane
   data_files:
-  - split: documents
+  - split: corpus
     path: ardupilot_plane/corpus.jsonl
   - split: queries
     path: ardupilot_plane/queries.jsonl
 - config_name: ardupilot_plane_params
   data_files:
-  - split: documents
+  - split: corpus
     path: ardupilot_plane_params/corpus.jsonl
   - split: queries
     path: ardupilot_plane_params/queries.jsonl
 - config_name: nasa_skylab
   data_files:
-  - split: documents
+  - split: corpus
     path: nasa_skylab/corpus.jsonl
   - split: queries
     path: nasa_skylab/queries.jsonl
@@ -91,7 +91,7 @@ That is why packages are designed so models **spend less capacity fighting noise
 
 - These are **not** “just another technical document set,” and **not** lab-clean synthetic IR fuel.
 - They are **LLM-native knowledge units** — prepared so the **model is the primary user**.
-- **What was left out + bounded packaging** is the practical expression of that design goal (best realistic case after careful packaging; residuals stay visible).
+- **What was left out + bounded packaging** is the practical expression of that design goal (best realistic case after careful packaging; what was left out stays visible).
 
 This is the story that should land with people who care about **production RAG quality** (and the LocalLLaMA / air-gapped crowd) rather than pure leaderboard optics: *here is what a knowledge package looks like when it was built for the model that has to live with it.*
 
@@ -163,11 +163,11 @@ This dataset packages **excerpts and structure** from:
 
 | Subset | Upstream material | Packaging |
 |--------|-------------------|-----------|
-| `ardupilot_plane` | ArduPilot wiki / Plane docs (community; check [ArduPilot license / wiki terms](https://ardupilot.org/)) | KBMill package packaging by CMiller56 |
-| `ardupilot_plane_params` | ArduPilot Plane parameter / log reference | KBMill package packaging by CMiller56 |
-| `nasa_skylab` | NASA official history (US government work; generally public domain in the US) | OCR what the read left out + package packaging by CMiller56 |
+| `ardupilot_plane` | ArduPilot wiki / Plane docs (community; check [ArduPilot license / wiki terms](https://ardupilot.org/)) | KBMill packaging by CMiller56 |
+| `ardupilot_plane_params` | ArduPilot Plane parameter / log reference | KBMill packaging by CMiller56 |
+| `nasa_skylab` | NASA official history (US government work; generally public domain in the US) | OCR, with what the read left out listed, packaging by CMiller56 |
 
-You are responsible for complying with upstream terms when redistributing full source documents. The **qrels, query list, published hit tables, and package packaging metadata** are provided to support evaluation that lists what was left out, and to cite the preparation method.
+You are responsible for complying with upstream terms when redistributing full source documents. The **qrels, query list, published hit tables, and packaging metadata** are provided to support evaluation that lists what was left out, and to cite the preparation method.
 
 If you need a single SPDX tag for tooling, treat this card’s `license: other` as intentional: composite upstream + evaluation packaging.
 
@@ -196,7 +196,7 @@ python3 scripts/build_hf_retrieval_dataset.py
 ## Changelog
 
 - 2026-10-02: Re-ran the 15 Skylab questions against the published ZIP (1,260 chunks, 120 left out of search, 1,140 eligible). Documents and published hits match that ranking. `baseline_results.json` is still the earlier measurement.
-- 2026-08-19: Rebuild documents after Camelot-fix gallery prepare again (Skylab eligible docs 1099→1141; Plane/Params unchanged). Package claims aligned with ZIP reality (`SECURITY_REPORT.md` + `craft_brief.md`; no invented `MILL_RECEIPT` / `residual_board.md` on every package). Catalog/LIBRARY_CARD chunk counts synced to ZIPs.
+- 2026-08-19: Rebuild documents after the Camelot-fix gallery was prepared again (Skylab eligible docs 1099→1141; Plane/Params unchanged). Package claims aligned with ZIP reality (`SECURITY_REPORT.md` + `craft_brief.md`; no invented `MILL_RECEIPT` / `residual_board.md` on every package). Catalog/LIBRARY_CARD chunk counts synced to ZIPs.
 - 2026-08-17: Rebuild documents from ZIPs prepared again for this library (wiki-nav strip + false-heading mop + `SECURITY_REPORT.md` in the package). Card names KBMill, package-vs-parse, pay-on-success. Published hits may still quote excerpts from before that preparation until the Plane/Params/Skylab *eval JSON* is re-run.
 - 2026-08-12: Clarify middle position — neither lab-clean nor raw dump; real source material that lists what was left out.
 - 2026-08-12: Add `ardupilot_plane_params` config (15q, dense tables) + composition link.

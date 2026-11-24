@@ -47,7 +47,7 @@ User question
     ├─ "how do I set up FBWA / failsafe / TECS?"      → ArduPilot_Plane
     ├─ "what is HEARTBEAT / message field?"          → ArduPilot_MAVLink
     ├─ "how do I do this in Mission Planner?"        → ArduPilot_MissionPlanner
-    └─ ambiguous → search Plane first; if hit is thin, Params; cite brick id
+    └─ ambiguous → search Plane first; if hit is thin, Params; cite the package id
 ```
 
 **Human custody:** routing can be soft (keywords + package craft notes) or hard (user selects library). Do not invent param values not present in the Params package.
@@ -98,4 +98,4 @@ Hub: [CMiller/kbmill-brick-retrieval](https://huggingface.co/datasets/CMiller/kb
 
 ---
 
-*Composition example for KBMill portable packages — CMiller56 / kbmill.com**
+*Composition example for KBMill portable packages — CMiller56 / kbmill.com*

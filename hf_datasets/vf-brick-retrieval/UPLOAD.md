@@ -28,7 +28,7 @@ cd /home/cmiller/Desktop/vf-brick-library/hf_datasets/vf-brick-retrieval
 
 huggingface-cli upload CMiller/kbmill-brick-retrieval . . \
   --repo-type dataset \
-  --commit-message "Initial VF brick retrieval demos (ArduPilot 20q + Skylab 15q)"
+  --commit-message "Initial package retrieval demos (ArduPilot 20 questions + Skylab 15 questions)"
 ```
 
 Or use the Python API:
@@ -41,7 +41,7 @@ api.upload_folder(
     folder_path=".",
     repo_id="CMiller/kbmill-brick-retrieval",
     repo_type="dataset",
-    commit_message="Initial VF brick retrieval demos",
+    commit_message="Initial package retrieval demos",
 )
 ```
 
@@ -66,6 +66,6 @@ python3 scripts/build_hf_retrieval_dataset.py
 
 ## Do not upload
 
-- Full portable ZIPs (stay on GitHub `vf-brick-library`)
+- Full portable ZIPs (stay on GitHub `kbmill-brick-library`)
 - `embeddings.npy` (re-derive with nomic-embed-text for fair model comparison)
 - Secrets / HF tokens
