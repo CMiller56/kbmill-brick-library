@@ -136,6 +136,16 @@ Not part of the founding set — separate proof that the programs that prepare t
 | [DroneCAN](bricks/DroneCAN/) | DroneCAN protocol | **v1 portable ZIP** |
 | [UAVCAN_cvra](bricks/UAVCAN_cvra/) | UAVCAN / CVRA-oriented facet | **v1 portable ZIP** |
 
+### Document samples milled 2026-12-08
+
+Short cuts of three public files, so a reader can see what the current programs do with a scanned advisory circular, a tax-instruction PDF, and a multi-table SEC filing. Cards say what was left out and what the read did not line up. These are samples, not the flagship retrieval demos.
+
+| Package | Description | Status |
+|-------|-------------|--------|
+| [FAA_AC_00_6A_Weather_Sample](bricks/FAA_AC_00_6A_Weather_Sample/) | FAA **AC 00-6A Aviation Weather** (1975), **pages 1–10 of 40** — cover, preface, and contents of a scan. US Government work. 10 of 25 passages left out of search | **sample ZIP** |
+| [IRS_Form_8863_Instructions](bricks/IRS_Form_8863_Instructions/) | IRS **2025 Instructions for Form 8863** (education credits), 9 pages. US Government work. Nothing left out of search. The first passage clips the title | **sample ZIP** |
+| [GME_10Q_20261031_Sample](bricks/GME_10Q_20261031_Sample/) | **GameStop Corp. Form 10-Q** for the period ended October 31, 2026. Company EDGAR filing, not a US government work. **Public gallery: no.** Tables are lines, not grids | **sample ZIP** |
+
 Each package folder has `*_portable.zip` + `LIBRARY_CARD.md` (purpose, rights, notes on what was left out, load tips). Machine index: [`catalog.json`](catalog.json).
 
 **Not affiliated with or endorsed by** the US Army, DoD, ArduPilot, CubePilot, DroneCAN, or UAVCAN projects. Source documentation remains under **upstream licenses** — see each card. ArduPilot wiki-class material is typically **CC BY-SA**; derived packages should keep **attribution + ShareAlike** on that content. Cards state the package’s license position explicitly. These packs are derived retrieval packages for tinkerers and integrators.
