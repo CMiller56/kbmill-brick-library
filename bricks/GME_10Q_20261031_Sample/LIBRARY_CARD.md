@@ -1,15 +1,15 @@
 # GameStop Corp. Form 10-Q, period ended October 31, 2026
 
 **Package id (folder):** `GME_10Q_20261031_Sample`
-**Chunks:** 109
+**Chunks:** 103
 **Left out of search / exclude_from_rag:** 0
-**Package:** `GME_10Q_20261031_Sample_portable.zip` (502 KB)
+**Package:** `GME_10Q_20261031_Sample_portable.zip` (480 KB)
 **Search smoke:** PASS
 **Public gallery:** **no**
 **Family:** document_sample
 **Rights class:** company SEC filing
 **Snapshot:** 2026-12-08
-**Job:** `mfg-02fecf0da1`
+**Job:** `mfg-52fc428dab`
 
 ## Purpose
 
@@ -19,13 +19,12 @@ This is the company's filing. It is not a work of the United States government, 
 
 ## What this run showed
 
-- The HTML reader returned the words and the figures. All 109 passages stayed in search.
-- The source file has 36 HTML tables. None of them is stored as a grid. A balance-sheet row is the label and then the amounts in date order. The three dates sit on one line above the rows: October 31, 2026, November 1, 2025, and January 31, 2026. Cash and cash equivalents is then `$ 5,139.9 $ 7,842.7 $ 6,304.7`.
-- A row whose label already contains figures mixes those figures with the column amounts. Receivables are described as net of an allowance of $0.5, $0.9, and $4.2, and the balances 55.7, 54.5, and 45.0 follow in the same stream.
-- One passage (`chunk-0001`) is the inline XBRL header: context names, units, and `us-gaap:` members. It is in search.
-- The package title came out as "Untitled Knowledge Base." The plant recorded title shred and math-display shred. Nothing was left out of search.
-
-No separate filing reader was added for this cut.
+- Remill 2026-12-08 after hunt H28. The HTML reader now stores the 36 statement tables as grids. All 103 passages stayed in search.
+- Cash and cash equivalents is `$5,139.9 | $7,842.7 | $6,304.7` under October 31, 2026, November 1, 2025, and January 31, 2026.
+- The receivables allowance stays in the row label (`$0.5`, `$0.9`, and `$4.2`). The balances are `55.7 | 54.5 | 45.0` in those date columns.
+- The inline XBRL header is left out of the extract. No passage contains `us-gaap:` or `xbrli:`.
+- The word `(unaudited)` is stuck on the front of the balance-sheet date line, so that header line has one more cell than the separator under it. The amount rows still have one cell per date.
+- The package title came out as "Untitled Knowledge Base." Nothing was left out of search.
 
 ## Sources
 
@@ -43,8 +42,8 @@ The text is GameStop Corp.'s public EDGAR submission. Filing on EDGAR makes the 
 ## How to use
 
 1. Unzip `GME_10Q_20261031_Sample_portable.zip`.
-2. Treat `chunk-0001` as filing machinery, not as a financial statement.
-3. Read a statement row as label, then amounts in the date order printed above that statement.
+2. Read a statement row as the label, then one amount under each date in the header.
+3. On the balance sheet, ignore the stray `(unaudited)` at the start of the date line. The three amounts still follow the three dates.
 4. The assistant is not bundled.
 
 ## Feedback

@@ -144,7 +144,7 @@ Short cuts of three public files, so a reader can see what the current programs 
 |-------|-------------|--------|
 | [FAA_AC_00_6A_Weather_Sample](bricks/FAA_AC_00_6A_Weather_Sample/) | FAA **AC 00-6A Aviation Weather** (1975), **pages 1–10 of 40** — cover, preface, and contents of a scan. US Government work. 10 of 25 passages left out of search | **sample ZIP** |
 | [IRS_Form_8863_Instructions](bricks/IRS_Form_8863_Instructions/) | IRS **2025 Instructions for Form 8863** (education credits), 9 pages. US Government work. Nothing left out of search. The first passage clips the title | **sample ZIP** |
-| [GME_10Q_20261031_Sample](bricks/GME_10Q_20261031_Sample/) | **GameStop Corp. Form 10-Q** for the period ended October 31, 2026. Company EDGAR filing, not a US government work. **Public gallery: no.** Tables are lines, not grids | **sample ZIP** |
+| [GME_10Q_20261031_Sample](bricks/GME_10Q_20261031_Sample/) | **GameStop Corp. Form 10-Q** for the period ended October 31, 2026. Company EDGAR filing, not a US government work. **Public gallery: no.** Statement tables are grids. The XBRL header is left out | **sample ZIP** |
 
 Each package folder has `*_portable.zip` + `LIBRARY_CARD.md` (purpose, rights, notes on what was left out, load tips). Machine index: [`catalog.json`](catalog.json).
 

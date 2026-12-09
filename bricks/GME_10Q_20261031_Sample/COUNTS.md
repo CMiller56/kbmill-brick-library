@@ -1,8 +1,8 @@
 Brick: GME_10Q_20261031_Sample
 Stamp: sample
 
-Chunks: 109
-Kept: 109
+Chunks: 103
+Kept: 103
 Refused: 0
 
 Reasons:
