@@ -6,6 +6,8 @@ The 16 September 2026 list below is the earlier shelf. The later list is introdu
 
 Each new card quotes from "Be it enacted." The GovInfo header before that line is named on the card and is not in the quote.
 
+The mill read these eight prints once, on this computer, in 47 seconds on 11 December 2026. 90 passages. That clock is one run, and it is not a page rate. S. 5889 is not included. After that read, a question uses the one card this map names.
+
 The House FY2027 defense bill is a different card. Open it only when the question is that bill: https://kbmill.com/bills/ndaa-fy2027-house/FOR_MODELS.md
 
 If this site is blocked, the same map is at https://github.com/CMiller56/kbmill-brick-library/blob/main/bricks/ai-legislation/FOR_MODELS.md
