@@ -5,7 +5,7 @@
 **Introduced by:** Mr. Rogers of Alabama. This print does not name a separate sponsor for each division.
 **Pages:** 4,110.
 **Passages:** 4,970.
-**Mill time:** 58 minutes, one run on this computer, 11 December 2026. Eleven files. No page was sent to the vision reader. No passage was marked doubtful. Ten files took about 3 to 4 minutes. Pages 1801–2200 took 21 minutes. After that read, a question uses a short passage from the package.
+**Mill time:** 58 minutes, one run on this computer, 11 December 2026. Eleven files. No page was sent to the vision reader. No passage was marked doubtful. Ten files took about 3 to 4 minutes. Pages 1801–2200 took 21 minutes. After that read, a question uses a short passage from the package. The model opens that passage. It does not search the whole file.
 **Left out of the quote:** nothing.
 **Still in the passage:** the House line numbers in the margin, and the printer lines at the bottom of a page, including the date line “December 8, 2026 (5:30 p.m.).” Those lines were in the file.
 **Source PDF:** https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf

@@ -12,7 +12,7 @@ The House PDF is the source file: https://rules.house.gov/sites/evo-subsites/rep
 
 This card is not part of the 16 September 2026 AI-print shelf.
 
-The mill read this file once, on this computer, in 58 minutes on 11 December 2026. No page was sent to the vision reader. Ten of the eleven files took about 3 to 4 minutes. Pages 1801–2200 took 21 minutes. That clock is one run. After that read, a question uses a short passage from the package. The file is not read again for that question.
+The mill read this file once, on this computer, in 58 minutes on 11 December 2026. No page was sent to the vision reader. Ten of the eleven files took about 3 to 4 minutes. Pages 1801–2200 took 21 minutes. That clock is one run. After that read, a question uses a short passage from the package. The model opens that passage. It does not search the whole file.
 
 Open at most four section files for one question. A question about one division opens the file that holds its first page. If the passage is not there, open the next file listed for that division. Cite the passage and the page. Do not open all eleven.
 
