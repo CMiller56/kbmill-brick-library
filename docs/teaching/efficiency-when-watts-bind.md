@@ -103,12 +103,12 @@ KBMill is built for a different pattern:
           that should not be trusted or quoted.
 
         - Often: point your own AI at that package.
-          The model answers questions instead of re-cleaning the set of documents.
+          Later questions use a short passage from the package. The model opens that passage. It does not search the whole file. The model answers questions instead of re-cleaning the set of documents.
 
       
       
 You keep the ZIP. We do not host a chat on your documents.
-        You pay only if we deliver a usable package.
+        The try is free, one finished package per email, only if the package is ready.
 
       
 That is not only a quality story. It is a
@@ -123,7 +123,7 @@ That is not only a quality story. It is a
       
         - Upfront bill (once per package).
           Preparing a bounded set of files — Small, Medium, or Hard.
-          Real cost, but finite. Under our door you pay only if we produce.
+          Real cost, but finite. On this site the try is free, only if the package is ready.
 
         - Ongoing bill (every question).
           Token spend each time the AI reads attached material and answers.

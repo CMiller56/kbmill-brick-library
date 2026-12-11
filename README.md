@@ -18,7 +18,7 @@ The model is fine. The documents are not.
 
 A **package** is a portable ZIP you keep. It lists what was left out. Structured stock, citations, and known junk are **left out of search** (listed, not hidden). Packages prepared again for this library include **`SECURITY_REPORT.md`** and **`craft_brief.md`**. The chat is not hosted here.
 
-**KBMill:** **[https://kbmill.com](https://kbmill.com)** — prepare the documents you already have. You pay $10 only if the finished package is ready to download. Up to 15 files or 150 megabytes. A file sent to the try on this site leaves the building. You keep the ZIP. Point your existing model at that package. The programs stay on your computer.
+**KBMill:** **[https://kbmill.com](https://kbmill.com)** — prepare the documents you already have. The try on this site is free. Up to 15 files or 150 megabytes. One finished package per email. A refused or failed job does not use the try. A file sent here leaves the building. You keep the ZIP. Point your existing model at that package. On your computer, your assistant runs the mill. The programs are $2,500, once, and they stay on your computer.
 
 **Teaching:** [kbmill.com/notes#questions](https://kbmill.com/notes#questions). Machine summary: [kbmill.com/llms.txt](https://kbmill.com/llms.txt).
 
@@ -154,11 +154,15 @@ The House FY2027 National Defense Authorization Act, as one card. The print says
 |-------|-------------|--------|
 | [NDAA_FY2027_House_20261208](bricks/NDAA_FY2027_House_20261208/) | House text of **8 December 2026**. Short title on page 1: Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027. **4,110 pages**, eleven files, 4,970 passages. Nothing left out of the quote. The House line numbers and the printer lines stayed in the passage. US Government work. Not an official House product. Not enacted law. | **text files** |
 
+The mill read this file once, on this computer, in 58 minutes on 11 December 2026. One run. After that read, the model opens the named passage. It does not search the whole file. The full clock is on `FOR_MODELS.md`.
+
 Same card on the site: https://kbmill.com/bills/ndaa-fy2027-house/
 
 ### AI bills not on the 16 September 2026 shelf
 
 Eight introduced prints, plus a map. Open [`bricks/ai-legislation/FOR_MODELS.md`](bricks/ai-legislation/FOR_MODELS.md) first, then the one card it names. Each quote starts at "Be it enacted." The GovInfo header before that line is named on the card. Text files only. No portable zip. Not in `catalog.json`. H.R. 10362 is dated 14 September 2026 and was not on that earlier shelf. S. 5889 is not in this folder.
+
+The mill read these eight prints once, on this computer, in 47 seconds on 11 December 2026. 90 passages. One run, and not a page rate. After that read, the model opens the one card the map names. It does not search every bill.
 
 Same map on the site: https://kbmill.com/bills/ai-legislation/
 
@@ -242,9 +246,9 @@ kbmill-brick-library/   # (local clone folder may still be named vf-brick-librar
 
 ## About KBMill
 
-**[KBMill](https://kbmill.com)** prepares your documents so an assistant can answer from them, show the source, and say so when the answer is not in the documents. You pay only if the package is ready. This repository is the public gallery of sample packages — proof, not a second product. Brand rule: [BRAND.md](BRAND.md).
+**[KBMill](https://kbmill.com)** prepares your documents so an assistant can answer from them, show the source, and say so when the answer is not in the documents. The try is free, one finished package per email, only if the package is ready. This repository is the public gallery of sample packages — proof, not a second product. Brand rule: [BRAND.md](BRAND.md).
 
-The try on this site is $10, up to 15 files or 150 megabytes, and a file sent there leaves the building. The programs are $2,500, once, on the buyer's computer (Linux, Docker or Podman, one line to carroll@kbmill.com). Files stay on that computer. The chat is not hosted here.
+The try on this site is free, one finished package per email, up to 15 files or 150 megabytes, only if the package is ready. A refused or failed job does not use the try. A file sent there leaves the building. The programs are $2,500, once, on the buyer's computer (Linux, Docker or Podman, one line to carroll@kbmill.com). Files stay on that computer. The chat is not hosted here.
 
 **Who builds this:** one human operator — not a community of developers and not a company product team. Feedback is welcome.
 

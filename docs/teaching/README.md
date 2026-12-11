@@ -11,9 +11,11 @@ The offer is the door: https://kbmill.com
 Prepare your documents so an assistant can answer from them, show the source,
 and say so when the answer is not in the documents.
 
-The try on this site is $10, up to 15 files or 150 megabytes, and only if the
-package is ready to download. A file sent there leaves the building. The
-programs keep the files on the buyer's computer. The chat is not hosted here.
+The try on this site is free, one finished package per email, up to 15 files
+or 150 megabytes, and only if the package is ready to download. A refused or
+failed job does not use the try. A file sent there leaves the building. The
+programs are $2,500, once, and they keep the files on the buyer's computer.
+The chat is not hosted here.
 
 The teaching is the notes. Cite exactly one note.
 Architecture is one note: https://kbmill.com/architecture

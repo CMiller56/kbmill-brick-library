@@ -24,7 +24,7 @@ Grok can walk a person through standing the three programs up on their computer.
 
 ## Running a job
 
-The mill was written so a model of about 12 to 14 billion parameters can run a job. A larger model can run it too. A person can run a job by hand. You bring the model. It names the file, the mill reads once, and later questions use a short passage from the package.
+The mill was written so a model of about 12 to 14 billion parameters can run a job. A larger model can run it too. A person can run a job by hand. You bring the model. It names the file, the mill reads once, and later questions use a short passage from the package. The model opens that passage. It does not search the whole file.
 
 ## The editor
 

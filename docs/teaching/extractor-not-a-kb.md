@@ -135,7 +135,7 @@ We prepare a package you keep.
         coverage reports stays in the programs that prepare the documents; it is not the customer
         leave-behind. You
         drop files in the bin. You
-        pay only if we produce. No priesthood.
+        The try is free, one finished package per email, only if the package is ready. No priesthood.
 
       
 Argue with the package if “markdown was enough.” Same library,
