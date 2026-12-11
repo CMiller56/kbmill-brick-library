@@ -146,7 +146,17 @@ Short cuts of three public files, so a reader can see what the current programs 
 | [IRS_Form_8863_Instructions](bricks/IRS_Form_8863_Instructions/) | IRS **2025 Instructions for Form 8863** (education credits), 9 pages. US Government work. Nothing left out of search. The first passage clips the title | **sample ZIP** |
 | [GME_10Q_20261031_Sample](bricks/GME_10Q_20261031_Sample/) | **GameStop Corp. Form 10-Q** for the period ended October 31, 2026. Company EDGAR filing, not a US government work. **Public gallery: no.** Statement tables are grids. The XBRL header is left out | **sample ZIP** |
 
-Each package folder has `*_portable.zip` + `LIBRARY_CARD.md` (purpose, rights, notes on what was left out, load tips). Machine index: [`catalog.json`](catalog.json).
+### House text, 8 December 2026
+
+The House FY2027 National Defense Authorization Act, as one card. The print says H.R. ll and the number is blank. Open `FOR_MODELS.md` first, then the one file that holds the page. These are the text files. There is no portable zip in this folder. It is not in `catalog.json`.
+
+| Package | Description | Status |
+|-------|-------------|--------|
+| [NDAA_FY2027_House_20261208](bricks/NDAA_FY2027_House_20261208/) | House text of **8 December 2026**. Short title on page 1: Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027. **4,110 pages**, eleven files, 4,970 passages. Nothing left out of the quote. The House line numbers and the printer lines stayed in the passage. US Government work. Not an official House product. Not enacted law. | **text files** |
+
+Same card on the site: https://kbmill.com/bills/ndaa-fy2027-house/
+
+Each package folder has `*_portable.zip` + `LIBRARY_CARD.md` (purpose, rights, notes on what was left out, load tips). Machine index: [`catalog.json`](catalog.json). The House text above is the exception: text files, no zip.
 
 **Not affiliated with or endorsed by** the US Army, DoD, ArduPilot, CubePilot, DroneCAN, or UAVCAN projects. Source documentation remains under **upstream licenses** — see each card. ArduPilot wiki-class material is typically **CC BY-SA**; derived packages should keep **attribution + ShareAlike** on that content. Cards state the package’s license position explicitly. These packs are derived retrieval packages for tinkerers and integrators.
 
