@@ -156,7 +156,13 @@ The House FY2027 National Defense Authorization Act, as one card. The print says
 
 Same card on the site: https://kbmill.com/bills/ndaa-fy2027-house/
 
-Each package folder has `*_portable.zip` + `LIBRARY_CARD.md` (purpose, rights, notes on what was left out, load tips). Machine index: [`catalog.json`](catalog.json). The House text above is the exception: text files, no zip.
+### AI bills not on the 16 September 2026 shelf
+
+Eight introduced prints, plus a map. Open [`bricks/ai-legislation/FOR_MODELS.md`](bricks/ai-legislation/FOR_MODELS.md) first, then the one card it names. Each quote starts at "Be it enacted." The GovInfo header before that line is named on the card. Text files only. No portable zip. Not in `catalog.json`. H.R. 10362 is dated 14 September 2026 and was not on that earlier shelf. S. 5889 is not in this folder.
+
+Same map on the site: https://kbmill.com/bills/ai-legislation/
+
+Each package folder has `*_portable.zip` + `LIBRARY_CARD.md` (purpose, rights, notes on what was left out, load tips). Machine index: [`catalog.json`](catalog.json). The House text above, and the AI-bill folders in this section, are the exception: text files, no zip.
 
 **Not affiliated with or endorsed by** the US Army, DoD, ArduPilot, CubePilot, DroneCAN, or UAVCAN projects. Source documentation remains under **upstream licenses** — see each card. ArduPilot wiki-class material is typically **CC BY-SA**; derived packages should keep **attribution + ShareAlike** on that content. Cards state the package’s license position explicitly. These packs are derived retrieval packages for tinkerers and integrators.
 
